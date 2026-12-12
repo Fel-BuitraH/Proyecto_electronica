@@ -1,0 +1,25 @@
+Gráfica 3: ln(T_agua/T0) = -k*(t - t0) + b
+Gráfica 4 (Newton): ln(ΔT/ΔT0) = -k*(t - t0) + b
+error_k = error estándar de la pendiente (linregress)
+error_tau = error_k / k^2
+
+                     Exp 1        Exp 2
+Experimento              1            2
+Archivo       botella_frio  icopor_frio
+T0_C                   6.5          6.5
+T_amb0_C             25.66         25.0
+DeltaT0_C           -19.16        -18.5
+k_G3             -0.002812    -0.003302
+error_k_G3        0.000009     0.000014
+tau_G3_min        -355.581     -302.822
+error_tau_G3         1.098        1.243
+b_G3                0.0433       0.1576
+R2_G3              0.97327      0.95372
+n_G3                  2881         2881
+k_G4              0.001496     0.003161
+error_k_G4        0.000003     0.000002
+tau_G4_min         668.295      316.372
+error_tau_G4         1.227        0.217
+b_G4               -0.0065       0.0079
+R2_G4              0.99039      0.99865
+n_G4                  2881         2881
