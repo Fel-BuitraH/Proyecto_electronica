@@ -21,7 +21,7 @@ const int NUM_MUESTRAS_FILTRO    = 50;   // Promedia 50 lecturas por sensor
 
 // --- CONDICIONES DE INICIO Y PARADA ---
 const bool inicio_disparo_T     = true;       // true = espera T_inicio_C | false = arranca ya
-const float T_inicio_C          = 10.0;       // Arranca t=0 cuando T_agua >= T_inicio_C
+const float T_inicio_C          = 6.50;       // Arranca t=0 cuando T_agua >= T_inicio_C
 const float margen_t_ambiente   = 1.0;        // Se detiene cuando T_agua >= T_amb - 1.0 °C
 const int lecturas_confirmacion = 10;         // Lecturas seguidas en equilibrio para detener
 const unsigned long t_max       = 14400000UL; // Límite de seguridad: 4 horas

@@ -1,0 +1,3980 @@
+# Esperando que T_agua baje a <= 60.00 C para arrancar t = 0...
+# Esperando | Agua: 61.25 C | Amb: 26.13 C | Inicio en <= 60.00
+# Esperando | Agua: 61.25 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 61.21 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 61.23 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 61.20 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 61.20 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 61.23 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 61.20 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 61.21 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 61.18 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 61.19 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.19 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.20 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.17 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 61.18 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 61.17 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 61.18 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 61.18 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 61.18 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 61.20 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 61.19 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 61.20 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 61.18 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 61.19 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 61.17 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 61.18 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 61.17 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 61.17 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 61.18 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 61.19 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.18 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.18 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.17 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.16 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.17 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.16 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 61.15 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.15 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 61.15 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.13 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.13 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 61.13 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 61.15 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 61.15 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 61.14 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 61.18 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 61.16 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 61.14 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 61.16 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 61.14 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 61.15 C | Amb: 26.13 C | Inicio en <= 60.00
+# Esperando | Agua: 61.14 C | Amb: 26.13 C | Inicio en <= 60.00
+# Esperando | Agua: 61.15 C | Amb: 26.13 C | Inicio en <= 60.00
+# Esperando | Agua: 61.15 C | Amb: 26.12 C | Inicio en <= 60.00
+# Esperando | Agua: 61.14 C | Amb: 26.12 C | Inicio en <= 60.00
+# Esperando | Agua: 61.16 C | Amb: 26.11 C | Inicio en <= 60.00
+# Esperando | Agua: 61.11 C | Amb: 26.11 C | Inicio en <= 60.00
+# Esperando | Agua: 61.13 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 61.14 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 61.13 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 61.14 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 61.14 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 61.12 C | Amb: 26.09 C | Inicio en <= 60.00
+# Esperando | Agua: 61.12 C | Amb: 26.07 C | Inicio en <= 60.00
+# Esperando | Agua: 61.11 C | Amb: 26.07 C | Inicio en <= 60.00
+# Esperando | Agua: 61.12 C | Amb: 26.06 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 61.11 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 61.08 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 26.03 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 26.02 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 26.01 C | Inicio en <= 60.00
+# Esperando | Agua: 61.11 C | Amb: 26.01 C | Inicio en <= 60.00
+# Esperando | Agua: 61.13 C | Amb: 26.01 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 26.01 C | Inicio en <= 60.00
+# Esperando | Agua: 61.06 C | Amb: 26.01 C | Inicio en <= 60.00
+# Esperando | Agua: 61.06 C | Amb: 26.00 C | Inicio en <= 60.00
+# Esperando | Agua: 61.06 C | Amb: 26.00 C | Inicio en <= 60.00
+# Esperando | Agua: 61.05 C | Amb: 25.99 C | Inicio en <= 60.00
+# Esperando | Agua: 61.06 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.08 C | Amb: 25.98 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.12 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 61.11 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.13 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.13 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 61.10 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 61.11 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 61.12 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 61.11 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 61.10 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 61.11 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 61.10 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 61.10 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 61.11 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 61.12 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 61.11 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 61.10 C | Amb: 25.90 C | Inicio en <= 60.00
+# Esperando | Agua: 61.10 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 61.06 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 61.11 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 61.08 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 61.07 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 61.08 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 61.07 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 61.08 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.05 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 61.06 C | Amb: 25.85 C | Inicio en <= 60.00
+# Esperando | Agua: 61.05 C | Amb: 25.85 C | Inicio en <= 60.00
+# Esperando | Agua: 61.04 C | Amb: 25.85 C | Inicio en <= 60.00
+# Esperando | Agua: 61.03 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.03 C | Amb: 25.85 C | Inicio en <= 60.00
+# Esperando | Agua: 61.03 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.03 C | Amb: 25.85 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.85 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.01 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.03 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.01 C | Amb: 25.85 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.85 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.01 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.05 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.04 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 61.07 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.10 C | Amb: 25.85 C | Inicio en <= 60.00
+# Esperando | Agua: 61.06 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 61.05 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 61.06 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 61.08 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 61.04 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 61.07 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.90 C | Inicio en <= 60.00
+# Esperando | Agua: 61.07 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 61.07 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 61.07 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 61.08 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 61.08 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 61.06 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 61.07 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 61.09 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 61.08 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.06 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.07 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.08 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.05 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.06 C | Amb: 25.98 C | Inicio en <= 60.00
+# Esperando | Agua: 61.06 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.04 C | Amb: 26.00 C | Inicio en <= 60.00
+# Esperando | Agua: 61.05 C | Amb: 25.98 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.99 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.99 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.99 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.99 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 25.99 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.03 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.01 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.03 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.01 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.03 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.05 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.05 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.05 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.03 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.05 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.03 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 61.04 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 61.03 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 61.03 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 61.01 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 61.02 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 25.99 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.99 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.98 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 25.99 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.00 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 25.99 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.00 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.00 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.00 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.01 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.01 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.01 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.02 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.03 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.03 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.05 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.05 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.96 C | Amb: 26.07 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.06 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.07 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.07 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.07 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 61.00 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 60.97 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.12 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.97 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.97 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.99 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.97 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.97 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.97 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.98 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.95 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.94 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.94 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.93 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.94 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.94 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.91 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.91 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.94 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.30 C | Inicio en <= 60.00
+# Esperando | Agua: 60.91 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.30 C | Inicio en <= 60.00
+# Esperando | Agua: 60.93 C | Amb: 26.30 C | Inicio en <= 60.00
+# Esperando | Agua: 60.94 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.93 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.90 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.30 C | Inicio en <= 60.00
+# Esperando | Agua: 60.89 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.90 C | Amb: 26.30 C | Inicio en <= 60.00
+# Esperando | Agua: 60.90 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.91 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.93 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.94 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.93 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.93 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.93 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.93 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.93 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.93 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.93 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.90 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.91 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.90 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.90 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.91 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.91 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.89 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.91 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.88 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.91 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.91 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.91 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.90 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.92 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.89 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.89 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.89 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.91 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.89 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.89 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.89 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.88 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.88 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.88 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.87 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.87 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.89 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.86 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.86 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.88 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.86 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.85 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.84 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.87 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.86 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.85 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.84 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.83 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.85 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.84 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.85 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.83 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.83 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.83 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.83 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.84 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.84 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.84 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.84 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.83 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.83 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.83 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.82 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.80 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.80 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.79 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.81 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.80 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.80 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.79 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.79 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.79 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.80 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.78 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.77 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.78 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.79 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.78 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.78 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.78 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.77 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.78 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.77 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.78 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.79 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.79 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.79 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.76 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.77 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.77 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.77 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.79 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.77 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.78 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.78 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.79 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.76 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.76 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.77 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.74 C | Amb: 26.13 C | Inicio en <= 60.00
+# Esperando | Agua: 60.78 C | Amb: 26.13 C | Inicio en <= 60.00
+# Esperando | Agua: 60.75 C | Amb: 26.11 C | Inicio en <= 60.00
+# Esperando | Agua: 60.78 C | Amb: 26.11 C | Inicio en <= 60.00
+# Esperando | Agua: 60.77 C | Amb: 26.11 C | Inicio en <= 60.00
+# Esperando | Agua: 60.77 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 60.73 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 60.73 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 60.74 C | Amb: 26.09 C | Inicio en <= 60.00
+# Esperando | Agua: 60.73 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 60.71 C | Amb: 26.09 C | Inicio en <= 60.00
+# Esperando | Agua: 60.71 C | Amb: 26.09 C | Inicio en <= 60.00
+# Esperando | Agua: 60.70 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.70 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.09 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.70 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 26.09 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.09 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.09 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 26.09 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.09 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.70 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.71 C | Amb: 26.07 C | Inicio en <= 60.00
+# Esperando | Agua: 60.70 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.05 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.06 C | Inicio en <= 60.00
+# Esperando | Agua: 60.70 C | Amb: 26.06 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.05 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.06 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.06 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.05 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.70 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.05 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.05 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.70 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.03 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.02 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.02 C | Inicio en <= 60.00
+# Esperando | Agua: 60.66 C | Amb: 26.02 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 26.02 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 26.01 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 26.00 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.01 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 26.00 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 25.99 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 25.98 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 25.98 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 60.66 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.66 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.66 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.68 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.69 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.66 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.66 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.66 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.66 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.67 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.90 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.90 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.90 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.90 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.65 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 60.64 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.86 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.61 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.61 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.61 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.61 C | Amb: 25.90 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.61 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.61 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.61 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.61 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.61 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.63 C | Amb: 25.87 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.88 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.61 C | Amb: 25.90 C | Inicio en <= 60.00
+# Esperando | Agua: 60.62 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.61 C | Amb: 25.89 C | Inicio en <= 60.00
+# Esperando | Agua: 60.59 C | Amb: 25.90 C | Inicio en <= 60.00
+# Esperando | Agua: 60.58 C | Amb: 25.90 C | Inicio en <= 60.00
+# Esperando | Agua: 60.54 C | Amb: 25.90 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.54 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.51 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.51 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.51 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.54 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.54 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.54 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.50 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 60.54 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.54 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.54 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.55 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.51 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.51 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.53 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.48 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.50 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.51 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.51 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.51 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.49 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.49 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.51 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.52 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.50 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.48 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.50 C | Amb: 25.90 C | Inicio en <= 60.00
+# Esperando | Agua: 60.49 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.48 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.48 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.49 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.49 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.48 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.48 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.47 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.48 C | Amb: 25.91 C | Inicio en <= 60.00
+# Esperando | Agua: 60.49 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.48 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.47 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.48 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.46 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.46 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.46 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.48 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.46 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.46 C | Amb: 25.92 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.46 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.46 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.47 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.42 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 25.93 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 25.94 C | Inicio en <= 60.00
+# Esperando | Agua: 60.42 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.42 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 25.95 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 25.97 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 25.96 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 25.98 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 25.99 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 26.00 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.01 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 26.03 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 26.06 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 26.07 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.11 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.12 C | Inicio en <= 60.00
+# Esperando | Agua: 60.46 C | Amb: 26.13 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.46 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.45 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.46 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.42 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.42 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.42 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.42 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.30 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.30 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.33 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 26.33 C | Inicio en <= 60.00
+# Esperando | Agua: 60.42 C | Amb: 26.34 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.34 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.34 C | Inicio en <= 60.00
+# Esperando | Agua: 60.44 C | Amb: 26.35 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.35 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.35 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.36 C | Inicio en <= 60.00
+# Esperando | Agua: 60.42 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.42 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.39 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.38 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.38 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.38 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.39 C | Amb: 26.38 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.38 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.43 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.40 C | Amb: 26.36 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.38 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.39 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.38 C | Amb: 26.36 C | Inicio en <= 60.00
+# Esperando | Agua: 60.41 C | Amb: 26.35 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.36 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.36 C | Inicio en <= 60.00
+# Esperando | Agua: 60.39 C | Amb: 26.34 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.35 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.32 C | Inicio en <= 60.00
+# Esperando | Agua: 60.38 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.32 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.30 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.30 C | Inicio en <= 60.00
+# Esperando | Agua: 60.38 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.30 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.38 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.38 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.35 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.34 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.35 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.38 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.34 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.37 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.32 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.38 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.35 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.35 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.35 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.33 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.34 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.33 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.36 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.35 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.33 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.33 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.33 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.32 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.32 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.31 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.32 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.31 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.30 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.30 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.28 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.30 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.30 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.29 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.27 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.29 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.29 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.27 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.28 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.29 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.27 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.27 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.27 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.27 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.28 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.27 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.28 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.27 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.24 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.24 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.24 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.23 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.28 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.23 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.23 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.24 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.24 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.24 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.23 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.23 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.23 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.23 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.24 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.25 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.26 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.23 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.23 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.21 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.22 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.24 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.24 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.24 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.22 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.21 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.20 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.20 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.21 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.17 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.18 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.20 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.20 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.18 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.21 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.21 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.17 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.18 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.18 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.18 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.20 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.21 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.18 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.20 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.21 C | Amb: 26.32 C | Inicio en <= 60.00
+# Esperando | Agua: 60.17 C | Amb: 26.33 C | Inicio en <= 60.00
+# Esperando | Agua: 60.18 C | Amb: 26.35 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.18 C | Amb: 26.39 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.39 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.42 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.43 C | Inicio en <= 60.00
+# Esperando | Agua: 60.16 C | Amb: 26.44 C | Inicio en <= 60.00
+# Esperando | Agua: 60.20 C | Amb: 26.46 C | Inicio en <= 60.00
+# Esperando | Agua: 60.18 C | Amb: 26.47 C | Inicio en <= 60.00
+# Esperando | Agua: 60.15 C | Amb: 26.48 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.49 C | Inicio en <= 60.00
+# Esperando | Agua: 60.16 C | Amb: 26.51 C | Inicio en <= 60.00
+# Esperando | Agua: 60.16 C | Amb: 26.52 C | Inicio en <= 60.00
+# Esperando | Agua: 60.15 C | Amb: 26.53 C | Inicio en <= 60.00
+# Esperando | Agua: 60.16 C | Amb: 26.55 C | Inicio en <= 60.00
+# Esperando | Agua: 60.14 C | Amb: 26.55 C | Inicio en <= 60.00
+# Esperando | Agua: 60.14 C | Amb: 26.57 C | Inicio en <= 60.00
+# Esperando | Agua: 60.14 C | Amb: 26.58 C | Inicio en <= 60.00
+# Esperando | Agua: 60.15 C | Amb: 26.59 C | Inicio en <= 60.00
+# Esperando | Agua: 60.17 C | Amb: 26.59 C | Inicio en <= 60.00
+# Esperando | Agua: 60.17 C | Amb: 26.60 C | Inicio en <= 60.00
+# Esperando | Agua: 60.17 C | Amb: 26.61 C | Inicio en <= 60.00
+# Esperando | Agua: 60.19 C | Amb: 26.60 C | Inicio en <= 60.00
+# Esperando | Agua: 60.15 C | Amb: 26.62 C | Inicio en <= 60.00
+# Esperando | Agua: 60.14 C | Amb: 26.61 C | Inicio en <= 60.00
+# Esperando | Agua: 60.15 C | Amb: 26.61 C | Inicio en <= 60.00
+# Esperando | Agua: 60.14 C | Amb: 26.62 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.62 C | Inicio en <= 60.00
+# Esperando | Agua: 60.14 C | Amb: 26.61 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.61 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.62 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.62 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.62 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.62 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.61 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.61 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.60 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.59 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.62 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.59 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.60 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.58 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.58 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.59 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.58 C | Inicio en <= 60.00
+# Esperando | Agua: 60.15 C | Amb: 26.57 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.57 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.57 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.57 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.56 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.56 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.56 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.55 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.55 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.55 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.54 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.54 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.53 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.53 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.54 C | Inicio en <= 60.00
+# Esperando | Agua: 60.14 C | Amb: 26.53 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.51 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.51 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.51 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.50 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.50 C | Inicio en <= 60.00
+# Esperando | Agua: 60.13 C | Amb: 26.50 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.48 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.48 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.48 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.46 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.47 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.47 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.46 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.46 C | Inicio en <= 60.00
+# Esperando | Agua: 60.12 C | Amb: 26.45 C | Inicio en <= 60.00
+# Esperando | Agua: 60.10 C | Amb: 26.46 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.45 C | Inicio en <= 60.00
+# Esperando | Agua: 60.10 C | Amb: 26.45 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.44 C | Inicio en <= 60.00
+# Esperando | Agua: 60.10 C | Amb: 26.41 C | Inicio en <= 60.00
+# Esperando | Agua: 60.10 C | Amb: 26.39 C | Inicio en <= 60.00
+# Esperando | Agua: 60.10 C | Amb: 26.38 C | Inicio en <= 60.00
+# Esperando | Agua: 60.10 C | Amb: 26.37 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.36 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.34 C | Inicio en <= 60.00
+# Esperando | Agua: 60.09 C | Amb: 26.33 C | Inicio en <= 60.00
+# Esperando | Agua: 60.09 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.09 C | Amb: 26.31 C | Inicio en <= 60.00
+# Esperando | Agua: 60.10 C | Amb: 26.30 C | Inicio en <= 60.00
+# Esperando | Agua: 60.09 C | Amb: 26.29 C | Inicio en <= 60.00
+# Esperando | Agua: 60.10 C | Amb: 26.28 C | Inicio en <= 60.00
+# Esperando | Agua: 60.11 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.08 C | Amb: 26.27 C | Inicio en <= 60.00
+# Esperando | Agua: 60.07 C | Amb: 26.26 C | Inicio en <= 60.00
+# Esperando | Agua: 60.09 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.09 C | Amb: 26.25 C | Inicio en <= 60.00
+# Esperando | Agua: 60.08 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.09 C | Amb: 26.24 C | Inicio en <= 60.00
+# Esperando | Agua: 60.07 C | Amb: 26.22 C | Inicio en <= 60.00
+# Esperando | Agua: 60.06 C | Amb: 26.23 C | Inicio en <= 60.00
+# Esperando | Agua: 60.08 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.07 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.09 C | Amb: 26.21 C | Inicio en <= 60.00
+# Esperando | Agua: 60.09 C | Amb: 26.20 C | Inicio en <= 60.00
+# Esperando | Agua: 60.07 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.09 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.08 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.08 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.09 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.06 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.08 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.06 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.07 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.09 C | Amb: 26.19 C | Inicio en <= 60.00
+# Esperando | Agua: 60.05 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.07 C | Amb: 26.17 C | Inicio en <= 60.00
+# Esperando | Agua: 60.07 C | Amb: 26.18 C | Inicio en <= 60.00
+# Esperando | Agua: 60.07 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.05 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.07 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.06 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.06 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.05 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.06 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.05 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.06 C | Amb: 26.16 C | Inicio en <= 60.00
+# Esperando | Agua: 60.07 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.05 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.06 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.04 C | Amb: 26.15 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.14 C | Inicio en <= 60.00
+# Esperando | Agua: 60.05 C | Amb: 26.12 C | Inicio en <= 60.00
+# Esperando | Agua: 60.05 C | Amb: 26.11 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 60.02 C | Amb: 26.11 C | Inicio en <= 60.00
+# Esperando | Agua: 60.05 C | Amb: 26.11 C | Inicio en <= 60.00
+# Esperando | Agua: 60.05 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 60.04 C | Amb: 26.09 C | Inicio en <= 60.00
+# Esperando | Agua: 60.04 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 60.04 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 60.04 C | Amb: 26.09 C | Inicio en <= 60.00
+# Esperando | Agua: 60.02 C | Amb: 26.10 C | Inicio en <= 60.00
+# Esperando | Agua: 60.06 C | Amb: 26.08 C | Inicio en <= 60.00
+# Esperando | Agua: 60.04 C | Amb: 26.07 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.06 C | Inicio en <= 60.00
+# Esperando | Agua: 60.02 C | Amb: 26.07 C | Inicio en <= 60.00
+# Esperando | Agua: 60.04 C | Amb: 26.06 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.05 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.05 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.05 C | Inicio en <= 60.00
+# Esperando | Agua: 60.06 C | Amb: 26.05 C | Inicio en <= 60.00
+# Esperando | Agua: 60.04 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.03 C | Inicio en <= 60.00
+# Esperando | Agua: 60.04 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.04 C | Amb: 26.03 C | Inicio en <= 60.00
+# Esperando | Agua: 60.04 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.04 C | Inicio en <= 60.00
+# Esperando | Agua: 60.01 C | Amb: 26.03 C | Inicio en <= 60.00
+# Esperando | Agua: 60.05 C | Amb: 26.03 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.03 C | Inicio en <= 60.00
+# Esperando | Agua: 60.02 C | Amb: 26.02 C | Inicio en <= 60.00
+# Esperando | Agua: 60.02 C | Amb: 26.03 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.03 C | Inicio en <= 60.00
+# Esperando | Agua: 60.03 C | Amb: 26.02 C | Inicio en <= 60.00
+# Esperando | Agua: 60.00 C | Amb: 26.02 C | Inicio en <= 60.00
+tiempo_s,tiempo_min,resistencia_ohm,temp_C,temp_amb_C
+0.0,0.000,2486.3,60.00,26.02
+5.0,0.083,2483.8,60.03,26.01
+10.0,0.167,2485.4,60.01,26.00
+15.0,0.250,2486.3,60.00,25.99
+20.0,0.333,2486.3,60.00,25.98
+25.0,0.417,2487.5,59.99,25.99
+30.0,0.500,2487.5,59.99,25.99
+35.0,0.583,2487.5,59.99,25.99
+40.0,0.667,2489.0,59.97,25.99
+45.0,0.750,2487.8,59.98,25.99
+50.0,0.833,2487.2,59.99,26.00
+55.0,0.917,2487.5,59.99,26.01
+60.0,1.000,2489.3,59.96,26.01
+65.0,1.083,2487.8,59.98,26.01
+70.0,1.167,2489.6,59.96,26.02
+75.0,1.250,2493.3,59.92,26.01
+80.0,1.333,2491.8,59.94,26.01
+85.0,1.417,2492.4,59.93,26.01
+90.0,1.500,2493.3,59.92,26.01
+95.0,1.583,2491.5,59.94,26.00
+100.0,1.667,2493.0,59.92,26.00
+105.0,1.750,2493.0,59.92,25.99
+110.0,1.833,2492.4,59.93,25.99
+115.0,1.917,2493.6,59.92,25.99
+120.0,2.000,2494.8,59.90,26.00
+125.0,2.083,2499.1,59.85,26.00
+130.0,2.167,2500.9,59.83,26.01
+135.0,2.250,2496.0,59.89,26.01
+140.0,2.333,2497.6,59.87,26.03
+145.0,2.417,2497.3,59.88,26.03
+150.0,2.500,2498.8,59.86,26.02
+155.0,2.583,2497.9,59.87,26.02
+160.0,2.667,2498.2,59.86,26.01
+165.0,2.750,2500.0,59.84,26.02
+170.0,2.833,2498.5,59.86,26.02
+175.0,2.917,2499.4,59.85,26.01
+180.0,3.000,2498.5,59.86,26.02
+185.0,3.083,2496.9,59.88,26.02
+190.0,3.167,2499.1,59.85,26.02
+195.0,3.250,2499.7,59.85,26.01
+200.0,3.333,2499.4,59.85,26.00
+205.0,3.417,2499.7,59.85,26.01
+210.0,3.500,2502.4,59.82,26.02
+215.0,3.583,2500.3,59.84,26.01
+220.0,3.667,2504.3,59.80,26.02
+225.0,3.750,2503.1,59.81,26.00
+230.0,3.833,2502.1,59.82,26.02
+235.0,3.917,2503.4,59.81,26.01
+240.0,4.000,2505.5,59.78,26.00
+245.0,4.083,2507.9,59.76,26.00
+250.0,4.167,2506.4,59.77,26.00
+255.0,4.250,2506.7,59.77,25.99
+260.0,4.333,2507.9,59.76,25.99
+265.0,4.417,2508.3,59.75,25.98
+270.0,4.500,2509.2,59.74,25.99
+275.0,4.583,2510.1,59.73,26.00
+280.0,4.667,2509.2,59.74,25.98
+285.0,4.750,2511.3,59.72,25.99
+290.0,4.833,2509.8,59.73,25.98
+295.0,4.917,2512.8,59.70,25.99
+300.0,5.000,2512.2,59.71,25.98
+305.0,5.083,2510.7,59.72,25.98
+310.0,5.167,2511.0,59.72,25.96
+315.0,5.250,2510.7,59.72,25.96
+320.0,5.333,2510.4,59.73,25.96
+325.0,5.417,2510.7,59.72,25.95
+330.0,5.500,2511.3,59.72,25.96
+335.0,5.583,2511.0,59.72,25.98
+340.0,5.667,2510.1,59.73,25.99
+345.0,5.750,2512.5,59.70,26.00
+350.0,5.833,2512.8,59.70,26.00
+355.0,5.917,2511.0,59.72,25.99
+360.0,6.000,2511.6,59.71,25.99
+365.0,6.083,2514.1,59.69,25.99
+370.0,6.167,2513.1,59.70,25.98
+375.0,6.250,2512.8,59.70,25.97
+380.0,6.333,2511.3,59.72,25.97
+385.0,6.417,2512.2,59.71,25.93
+390.0,6.500,2513.1,59.70,25.91
+395.0,6.583,2517.4,59.65,25.90
+400.0,6.667,2516.5,59.66,25.90
+405.0,6.750,2516.5,59.66,25.90
+410.0,6.833,2516.2,59.66,25.90
+415.0,6.917,2517.4,59.65,25.91
+420.0,7.000,2518.4,59.64,25.93
+425.0,7.083,2517.4,59.65,25.93
+430.0,7.167,2518.0,59.64,25.97
+435.0,7.250,2517.1,59.65,25.98
+440.0,7.333,2517.7,59.65,26.01
+445.0,7.417,2519.0,59.63,26.05
+450.0,7.500,2520.2,59.62,26.08
+455.0,7.583,2519.0,59.63,26.14
+460.0,7.667,2521.1,59.61,26.16
+465.0,7.750,2520.8,59.61,26.16
+470.0,7.833,2520.5,59.62,26.20
+475.0,7.917,2522.0,59.60,26.21
+480.0,8.000,2521.7,59.60,26.21
+485.0,8.083,2522.0,59.60,26.22
+490.0,8.167,2523.3,59.58,26.21
+495.0,8.250,2523.0,59.59,26.21
+500.0,8.333,2523.6,59.58,26.20
+505.0,8.417,2524.8,59.57,26.20
+510.0,8.500,2525.4,59.56,26.19
+515.0,8.583,2524.5,59.57,26.20
+520.0,8.667,2525.1,59.56,26.20
+525.0,8.750,2525.7,59.56,26.19
+530.0,8.833,2530.0,59.51,26.19
+535.0,8.917,2529.4,59.52,26.19
+540.0,9.000,2529.7,59.51,26.19
+545.0,9.083,2530.0,59.51,26.19
+550.0,9.167,2528.2,59.53,26.19
+555.0,9.250,2531.5,59.49,26.19
+560.0,9.333,2529.7,59.51,26.20
+565.0,9.417,2528.5,59.53,26.19
+570.0,9.500,2529.1,59.52,26.18
+575.0,9.583,2531.2,59.50,26.17
+580.0,9.667,2530.9,59.50,26.17
+585.0,9.750,2529.7,59.51,26.19
+590.0,9.833,2532.8,59.48,26.18
+595.0,9.917,2532.2,59.49,26.18
+600.0,10.000,2531.9,59.49,26.19
+605.0,10.083,2534.0,59.47,26.19
+610.0,10.167,2534.0,59.47,26.19
+615.0,10.250,2534.3,59.46,26.18
+620.0,10.333,2534.9,59.46,26.19
+625.0,10.417,2534.6,59.46,26.19
+630.0,10.500,2536.5,59.44,26.19
+635.0,10.583,2536.2,59.44,26.19
+640.0,10.667,2536.2,59.44,26.19
+645.0,10.750,2536.8,59.43,26.18
+650.0,10.833,2535.5,59.45,26.18
+655.0,10.917,2536.5,59.44,26.18
+660.0,11.000,2538.0,59.42,26.19
+665.0,11.083,2536.8,59.43,26.19
+670.0,11.167,2538.6,59.41,26.19
+675.0,11.250,2538.0,59.42,26.19
+680.0,11.333,2537.1,59.43,26.19
+685.0,11.417,2536.8,59.43,26.19
+690.0,11.500,2538.6,59.41,26.19
+695.0,11.583,2538.6,59.41,26.20
+700.0,11.667,2537.7,59.42,26.20
+705.0,11.750,2538.6,59.41,26.20
+710.0,11.833,2539.5,59.40,26.20
+715.0,11.917,2542.0,59.38,26.19
+720.0,12.000,2539.8,59.40,26.20
+725.0,12.083,2544.5,59.35,26.19
+730.0,12.167,2543.2,59.36,26.20
+735.0,12.250,2542.6,59.37,26.19
+740.0,12.333,2542.3,59.37,26.19
+745.0,12.417,2542.6,59.37,26.20
+750.0,12.500,2543.5,59.36,26.20
+755.0,12.583,2544.1,59.35,26.19
+760.0,12.667,2543.5,59.36,26.21
+765.0,12.750,2544.1,59.35,26.21
+770.0,12.833,2543.2,59.36,26.20
+775.0,12.917,2543.5,59.36,26.20
+780.0,13.000,2543.2,59.36,26.19
+785.0,13.083,2546.3,59.33,26.19
+790.0,13.167,2546.3,59.33,26.19
+795.0,13.250,2544.5,59.35,26.19
+800.0,13.333,2546.9,59.32,26.18
+805.0,13.417,2547.8,59.31,26.19
+810.0,13.500,2550.3,59.29,26.19
+815.0,13.583,2550.6,59.28,26.19
+820.0,13.667,2550.0,59.29,26.19
+825.0,13.750,2550.6,59.28,26.19
+830.0,13.833,2550.0,59.29,26.20
+835.0,13.917,2547.8,59.31,26.19
+840.0,14.000,2549.7,59.29,26.20
+845.0,14.083,2550.9,59.28,26.20
+850.0,14.167,2550.3,59.29,26.19
+855.0,14.250,2551.2,59.28,26.19
+860.0,14.333,2551.2,59.28,26.19
+865.0,14.417,2552.1,59.27,26.19
+870.0,14.500,2551.5,59.27,26.20
+875.0,14.583,2552.5,59.26,26.20
+880.0,14.667,2553.4,59.25,26.21
+885.0,14.750,2552.5,59.26,26.21
+890.0,14.833,2552.8,59.26,26.22
+895.0,14.917,2552.8,59.26,26.19
+900.0,15.000,2553.4,59.25,26.21
+905.0,15.083,2552.1,59.27,26.20
+910.0,15.167,2554.0,59.25,26.21
+915.0,15.250,2553.1,59.26,26.21
+920.0,15.333,2553.4,59.25,26.23
+925.0,15.417,2555.2,59.23,26.21
+930.0,15.500,2558.0,59.20,26.20
+935.0,15.583,2556.8,59.22,26.20
+940.0,15.667,2556.8,59.22,26.20
+945.0,15.750,2556.8,59.22,26.20
+950.0,15.833,2557.1,59.21,26.20
+955.0,15.917,2559.5,59.18,26.21
+960.0,16.000,2559.9,59.18,26.21
+965.0,16.083,2558.3,59.20,26.20
+970.0,16.167,2555.8,59.23,26.19
+975.0,16.250,2557.1,59.21,26.17
+980.0,16.333,2559.5,59.18,26.16
+985.0,16.417,2560.5,59.17,26.19
+990.0,16.500,2560.2,59.18,26.20
+995.0,16.583,2562.9,59.15,26.27
+1000.0,16.667,2562.3,59.15,26.35
+1005.0,16.750,2561.4,59.16,26.44
+1010.0,16.833,2562.0,59.16,26.52
+1015.0,16.917,2562.0,59.16,26.57
+1020.0,17.000,2562.3,59.15,26.59
+1025.0,17.083,2563.6,59.14,26.58
+1030.0,17.167,2565.4,59.12,26.56
+1035.0,17.250,2566.0,59.11,26.55
+1040.0,17.333,2566.3,59.11,26.54
+1045.0,17.417,2566.3,59.11,26.53
+1050.0,17.500,2567.6,59.10,26.51
+1055.0,17.583,2567.6,59.10,26.51
+1060.0,17.667,2568.2,59.09,26.54
+1065.0,17.750,2569.1,59.08,26.55
+1070.0,17.833,2567.6,59.10,26.58
+1075.0,17.917,2567.6,59.10,26.60
+1080.0,18.000,2568.2,59.09,26.58
+1085.0,18.083,2568.5,59.09,26.57
+1090.0,18.167,2569.4,59.08,26.56
+1095.0,18.250,2569.7,59.07,26.55
+1100.0,18.333,2570.3,59.07,26.54
+1105.0,18.417,2569.4,59.08,26.53
+1110.0,18.500,2570.3,59.07,26.51
+1115.0,18.583,2570.0,59.07,26.51
+1120.0,18.667,2570.3,59.07,26.49
+1125.0,18.750,2571.0,59.06,26.48
+1130.0,18.833,2570.7,59.06,26.46
+1135.0,18.917,2571.0,59.06,26.46
+1140.0,19.000,2572.8,59.04,26.45
+1145.0,19.083,2572.2,59.05,26.45
+1150.0,19.167,2571.6,59.05,26.43
+1155.0,19.250,2573.7,59.03,26.41
+1160.0,19.333,2574.1,59.03,26.40
+1165.0,19.417,2572.5,59.04,26.41
+1170.0,19.500,2573.1,59.04,26.41
+1175.0,19.583,2574.7,59.02,26.41
+1180.0,19.667,2575.0,59.02,26.38
+1185.0,19.750,2575.6,59.01,26.38
+1190.0,19.833,2576.8,59.00,26.37
+1195.0,19.917,2575.3,59.01,26.37
+1200.0,20.000,2575.3,59.01,26.38
+1205.0,20.083,2577.5,58.99,26.38
+1210.0,20.167,2575.9,59.01,26.38
+1215.0,20.250,2579.0,58.97,26.37
+1220.0,20.333,2579.3,58.97,26.38
+1225.0,20.417,2580.5,58.96,26.37
+1230.0,20.500,2581.2,58.95,26.37
+1235.0,20.583,2580.2,58.96,26.36
+1240.0,20.667,2578.7,58.98,26.36
+1245.0,20.750,2580.2,58.96,26.36
+1250.0,20.833,2579.3,58.97,26.35
+1255.0,20.917,2579.3,58.97,26.35
+1260.0,21.000,2580.2,58.96,26.37
+1265.0,21.083,2581.8,58.94,26.35
+1270.0,21.167,2580.9,58.95,26.35
+1275.0,21.250,2581.8,58.94,26.36
+1280.0,21.333,2583.3,58.93,26.35
+1285.0,21.417,2584.3,58.92,26.34
+1290.0,21.500,2584.0,58.92,26.34
+1295.0,21.583,2584.3,58.92,26.33
+1300.0,21.667,2586.1,58.90,26.34
+1305.0,21.750,2586.7,58.89,26.35
+1310.0,21.833,2586.4,58.89,26.35
+1315.0,21.917,2586.4,58.89,26.35
+1320.0,22.000,2585.5,58.90,26.34
+1325.0,22.083,2584.6,58.91,26.32
+1330.0,22.167,2586.1,58.90,26.32
+1335.0,22.250,2586.1,58.90,26.27
+1340.0,22.333,2585.2,58.91,26.28
+1345.0,22.417,2585.5,58.90,26.28
+1350.0,22.500,2585.8,58.90,26.25
+1355.0,22.583,2590.8,58.85,26.26
+1360.0,22.667,2593.6,58.82,26.25
+1365.0,22.750,2594.5,58.81,26.25
+1370.0,22.833,2594.5,58.81,26.25
+1375.0,22.917,2590.1,58.85,26.25
+1380.0,23.000,2591.4,58.84,26.24
+1385.0,23.083,2594.2,58.81,26.24
+1390.0,23.167,2591.7,58.84,26.25
+1395.0,23.250,2593.9,58.81,26.24
+1400.0,23.333,2594.2,58.81,26.24
+1405.0,23.417,2592.6,58.83,26.23
+1410.0,23.500,2596.7,58.78,26.21
+1415.0,23.583,2596.0,58.79,26.21
+1420.0,23.667,2598.2,58.77,26.22
+1425.0,23.750,2596.7,58.78,26.23
+1430.0,23.833,2597.0,58.78,26.24
+1435.0,23.917,2596.0,58.79,26.23
+1440.0,24.000,2597.3,58.78,26.26
+1445.0,24.083,2598.8,58.76,26.26
+1450.0,24.167,2599.8,58.75,26.25
+1455.0,24.250,2601.0,58.74,26.27
+1460.0,24.333,2600.7,58.74,26.27
+1465.0,24.417,2601.3,58.73,26.26
+1470.0,24.500,2600.7,58.74,26.24
+1475.0,24.583,2599.5,58.75,26.25
+1480.0,24.667,2599.1,58.76,26.23
+1485.0,24.750,2600.7,58.74,26.23
+1490.0,24.833,2601.0,58.74,26.24
+1495.0,24.917,2600.7,58.74,26.24
+1500.0,25.000,2603.8,58.71,26.26
+1505.0,25.083,2604.1,58.70,26.26
+1510.0,25.167,2601.3,58.73,26.27
+1515.0,25.250,2603.2,58.71,26.27
+1520.0,25.333,2604.1,58.70,26.27
+1525.0,25.417,2601.3,58.73,26.28
+1530.0,25.500,2603.5,58.71,26.28
+1535.0,25.583,2601.9,58.73,26.28
+1540.0,25.667,2603.2,58.71,26.28
+1545.0,25.750,2603.8,58.71,26.28
+1550.0,25.833,2606.3,58.68,26.28
+1555.0,25.917,2604.7,58.70,26.28
+1560.0,26.000,2607.8,58.66,26.28
+1565.0,26.083,2608.5,58.66,26.28
+1570.0,26.167,2606.6,58.68,26.28
+1575.0,26.250,2607.5,58.67,26.29
+1580.0,26.333,2606.9,58.67,26.31
+1585.0,26.417,2606.6,58.68,26.30
+1590.0,26.500,2608.8,58.65,26.29
+1595.0,26.583,2608.8,58.65,26.28
+1600.0,26.667,2606.6,58.68,26.28
+1605.0,26.750,2607.8,58.66,26.25
+1610.0,26.833,2608.1,58.66,26.28
+1615.0,26.917,2609.1,58.65,26.28
+1620.0,27.000,2610.6,58.63,26.26
+1625.0,27.083,2609.1,58.65,26.28
+1630.0,27.167,2608.5,58.66,26.27
+1635.0,27.250,2608.8,58.65,26.27
+1640.0,27.333,2608.8,58.65,26.27
+1645.0,27.417,2610.0,58.64,26.26
+1650.0,27.500,2610.0,58.64,26.26
+1655.0,27.583,2609.1,58.65,26.28
+1660.0,27.667,2610.3,58.64,26.27
+1665.0,27.750,2611.9,58.62,26.27
+1670.0,27.833,2610.9,58.63,26.28
+1675.0,27.917,2610.6,58.63,26.28
+1680.0,28.000,2613.1,58.61,26.28
+1685.0,28.083,2614.1,58.60,26.29
+1690.0,28.167,2615.6,58.58,26.29
+1695.0,28.250,2614.7,58.59,26.30
+1700.0,28.333,2614.1,58.60,26.29
+1705.0,28.417,2615.9,58.58,26.29
+1710.0,28.500,2618.7,58.55,26.30
+1715.0,28.583,2617.5,58.56,26.31
+1720.0,28.667,2618.1,58.55,26.30
+1725.0,28.750,2618.1,58.55,26.31
+1730.0,28.833,2617.2,58.56,26.34
+1735.0,28.917,2617.5,58.56,26.33
+1740.0,29.000,2619.7,58.54,26.32
+1745.0,29.083,2617.2,58.56,26.32
+1750.0,29.167,2617.5,58.56,26.32
+1755.0,29.250,2617.5,58.56,26.33
+1760.0,29.333,2622.5,58.51,26.32
+1765.0,29.417,2621.2,58.52,26.33
+1770.0,29.500,2622.5,58.51,26.33
+1775.0,29.583,2624.0,58.49,26.33
+1780.0,29.667,2623.7,58.49,26.33
+1785.0,29.750,2625.0,58.48,26.30
+1790.0,29.833,2625.6,58.47,26.30
+1795.0,29.917,2625.0,58.48,26.30
+1800.0,30.000,2625.6,58.47,26.32
+1805.0,30.083,2626.5,58.46,26.32
+1810.0,30.167,2625.3,58.48,26.34
+1815.0,30.250,2626.2,58.47,26.34
+1820.0,30.333,2627.1,58.46,26.34
+1825.0,30.417,2627.1,58.46,26.34
+1830.0,30.500,2628.1,58.45,26.33
+1835.0,30.583,2628.1,58.45,26.31
+1840.0,30.667,2630.6,58.42,26.28
+1845.0,30.750,2627.8,58.45,26.29
+1850.0,30.833,2629.0,58.44,26.29
+1855.0,30.917,2629.3,58.43,26.28
+1860.0,31.000,2631.5,58.41,26.29
+1865.0,31.083,2631.5,58.41,26.28
+1870.0,31.167,2629.9,58.43,26.28
+1875.0,31.250,2631.2,58.41,26.29
+1880.0,31.333,2632.7,58.40,26.29
+1885.0,31.417,2633.7,58.39,26.31
+1890.0,31.500,2634.3,58.38,26.31
+1895.0,31.583,2631.5,58.41,26.32
+1900.0,31.667,2634.3,58.38,26.33
+1905.0,31.750,2633.7,58.39,26.34
+1910.0,31.833,2633.7,58.39,26.35
+1915.0,31.917,2634.3,58.38,26.35
+1920.0,32.000,2632.4,58.40,26.36
+1925.0,32.083,2636.8,58.36,26.36
+1930.0,32.167,2634.3,58.38,26.37
+1935.0,32.250,2637.7,58.35,26.37
+1940.0,32.333,2634.0,58.38,26.37
+1945.0,32.417,2636.2,58.36,26.36
+1950.0,32.500,2636.8,58.36,26.34
+1955.0,32.583,2636.5,58.36,26.32
+1960.0,32.667,2638.7,58.34,26.34
+1965.0,32.750,2638.7,58.34,26.33
+1970.0,32.833,2637.1,58.35,26.33
+1975.0,32.917,2639.0,58.33,26.35
+1980.0,33.000,2636.8,58.36,26.35
+1985.0,33.083,2640.9,58.31,26.35
+1990.0,33.167,2637.1,58.35,26.33
+1995.0,33.250,2634.9,58.38,26.32
+2000.0,33.333,2639.3,58.33,26.30
+2005.0,33.417,2640.6,58.32,26.30
+2010.0,33.500,2643.1,58.29,26.30
+2015.0,33.583,2643.4,58.29,26.31
+2020.0,33.667,2642.7,58.29,26.30
+2025.0,33.750,2642.1,58.30,26.32
+2030.0,33.833,2641.8,58.30,26.32
+2035.0,33.917,2641.2,58.31,26.33
+2040.0,34.000,2639.9,58.32,26.32
+2045.0,34.083,2642.1,58.30,26.34
+2050.0,34.167,2640.2,58.32,26.33
+2055.0,34.250,2640.9,58.31,26.33
+2060.0,34.333,2642.7,58.29,26.33
+2065.0,34.417,2643.7,58.28,26.34
+2070.0,34.500,2643.7,58.28,26.33
+2075.0,34.583,2648.1,58.24,26.33
+2080.0,34.667,2647.7,58.24,26.33
+2085.0,34.750,2646.8,58.25,26.33
+2090.0,34.833,2648.1,58.24,26.31
+2095.0,34.917,2648.1,58.24,26.31
+2100.0,35.000,2646.5,58.25,26.33
+2105.0,35.083,2647.1,58.25,26.32
+2110.0,35.167,2646.5,58.25,26.33
+2115.0,35.250,2648.7,58.23,26.33
+2120.0,35.333,2652.4,58.19,26.33
+2125.0,35.417,2652.7,58.19,26.35
+2130.0,35.500,2652.7,58.19,26.33
+2135.0,35.583,2653.1,58.18,26.33
+2140.0,35.667,2651.8,58.20,26.33
+2145.0,35.750,2654.3,58.17,26.33
+2150.0,35.833,2654.0,58.17,26.33
+2155.0,35.917,2653.7,58.18,26.33
+2160.0,36.000,2657.4,58.14,26.35
+2165.0,36.083,2653.7,58.18,26.35
+2170.0,36.167,2651.8,58.20,26.34
+2175.0,36.250,2654.0,58.17,26.35
+2180.0,36.333,2653.1,58.18,26.33
+2185.0,36.417,2654.3,58.17,26.33
+2190.0,36.500,2654.6,58.17,26.33
+2195.0,36.583,2658.7,58.13,26.33
+2200.0,36.667,2657.1,58.14,26.35
+2205.0,36.750,2659.3,58.12,26.34
+2210.0,36.833,2655.6,58.16,26.33
+2215.0,36.917,2655.6,58.16,26.33
+2220.0,37.000,2656.5,58.15,26.33
+2225.0,37.083,2656.2,58.15,26.33
+2230.0,37.167,2659.3,58.12,26.35
+2235.0,37.250,2658.4,58.13,26.34
+2240.0,37.333,2659.3,58.12,26.34
+2245.0,37.417,2660.9,58.10,26.35
+2250.0,37.500,2660.6,58.11,26.34
+2255.0,37.583,2661.2,58.10,26.33
+2260.0,37.667,2660.6,58.11,26.34
+2265.0,37.750,2660.9,58.10,26.36
+2270.0,37.833,2661.8,58.09,26.37
+2275.0,37.917,2659.3,58.12,26.37
+2280.0,38.000,2660.3,58.11,26.37
+2285.0,38.083,2661.5,58.10,26.37
+2290.0,38.167,2661.2,58.10,26.37
+2295.0,38.250,2661.8,58.09,26.36
+2300.0,38.333,2661.2,58.10,26.37
+2305.0,38.417,2662.5,58.09,26.37
+2310.0,38.500,2662.8,58.08,26.37
+2315.0,38.583,2665.9,58.05,26.36
+2320.0,38.667,2663.4,58.08,26.36
+2325.0,38.750,2662.8,58.08,26.37
+2330.0,38.833,2664.0,58.07,26.37
+2335.0,38.917,2665.3,58.06,26.37
+2340.0,39.000,2667.8,58.03,26.36
+2345.0,39.083,2669.4,58.01,26.37
+2350.0,39.167,2667.2,58.04,26.38
+2355.0,39.250,2670.6,58.00,26.37
+2360.0,39.333,2671.2,57.99,26.37
+2365.0,39.417,2671.6,57.99,26.37
+2370.0,39.500,2671.9,57.99,26.36
+2375.0,39.583,2669.7,58.01,26.35
+2380.0,39.667,2669.0,58.02,26.37
+2385.0,39.750,2669.7,58.01,26.37
+2390.0,39.833,2672.2,57.98,26.36
+2395.0,39.917,2670.6,58.00,26.37
+2400.0,40.000,2670.3,58.00,26.37
+2405.0,40.083,2669.7,58.01,26.36
+2410.0,40.167,2670.9,58.00,26.37
+2415.0,40.250,2669.4,58.01,26.37
+2420.0,40.333,2671.9,57.99,26.35
+2425.0,40.417,2671.6,57.99,26.36
+2430.0,40.500,2671.2,57.99,26.36
+2435.0,40.583,2673.1,57.98,26.35
+2440.0,40.667,2672.5,57.98,26.36
+2445.0,40.750,2674.7,57.96,26.37
+2450.0,40.833,2672.2,57.98,26.36
+2455.0,40.917,2671.9,57.99,26.36
+2460.0,41.000,2675.0,57.96,26.35
+2465.0,41.083,2673.4,57.97,26.36
+2470.0,41.167,2676.9,57.94,26.37
+2475.0,41.250,2678.5,57.92,26.36
+2480.0,41.333,2676.0,57.95,26.37
+2485.0,41.417,2675.6,57.95,26.37
+2490.0,41.500,2674.1,57.97,26.37
+2495.0,41.583,2676.6,57.94,26.38
+2500.0,41.667,2676.6,57.94,26.38
+2505.0,41.750,2676.6,57.94,26.38
+2510.0,41.833,2676.9,57.94,26.38
+2515.0,41.917,2680.0,57.90,26.38
+2520.0,42.000,2680.0,57.90,26.38
+2525.0,42.083,2681.0,57.89,26.37
+2530.0,42.167,2679.7,57.91,26.38
+2535.0,42.250,2679.1,57.91,26.37
+2540.0,42.333,2681.3,57.89,26.38
+2545.0,42.417,2679.7,57.91,26.38
+2550.0,42.500,2680.7,57.90,26.38
+2555.0,42.583,2680.4,57.90,26.38
+2560.0,42.667,2684.4,57.86,26.38
+2565.0,42.750,2681.0,57.89,26.38
+2570.0,42.833,2684.8,57.85,26.38
+2575.0,42.917,2684.4,57.86,26.39
+2580.0,43.000,2685.7,57.84,26.38
+2585.0,43.083,2684.1,57.86,26.38
+2590.0,43.167,2684.8,57.85,26.37
+2595.0,43.250,2685.7,57.84,26.37
+2600.0,43.333,2685.7,57.84,26.37
+2605.0,43.417,2688.5,57.82,26.37
+2610.0,43.500,2687.6,57.83,26.40
+2615.0,43.583,2687.9,57.82,26.39
+2620.0,43.667,2685.7,57.84,26.41
+2625.0,43.750,2688.5,57.82,26.40
+2630.0,43.833,2688.8,57.81,26.41
+2635.0,43.917,2688.8,57.81,26.40
+2640.0,44.000,2689.8,57.80,26.40
+2645.0,44.083,2689.8,57.80,26.40
+2650.0,44.167,2690.7,57.79,26.38
+2655.0,44.250,2690.1,57.80,26.40
+2660.0,44.333,2688.8,57.81,26.39
+2665.0,44.417,2692.0,57.78,26.39
+2670.0,44.500,2690.1,57.80,26.39
+2675.0,44.583,2691.0,57.79,26.40
+2680.0,44.667,2691.0,57.79,26.39
+2685.0,44.750,2692.3,57.78,26.40
+2690.0,44.833,2691.7,57.78,26.40
+2695.0,44.917,2693.6,57.76,26.40
+2700.0,45.000,2692.0,57.78,26.40
+2705.0,45.083,2695.5,57.74,26.40
+2710.0,45.167,2693.6,57.76,26.42
+2715.0,45.250,2697.3,57.72,26.42
+2720.0,45.333,2693.9,57.76,26.43
+2725.0,45.417,2693.6,57.76,26.42
+2730.0,45.500,2694.8,57.75,26.42
+2735.0,45.583,2694.2,57.76,26.42
+2740.0,45.667,2695.1,57.75,26.40
+2745.0,45.750,2694.5,57.75,26.41
+2750.0,45.833,2698.3,57.72,26.40
+2755.0,45.917,2694.8,57.75,26.40
+2760.0,46.000,2695.1,57.75,26.41
+2765.0,46.083,2694.8,57.75,26.40
+2770.0,46.167,2696.4,57.73,26.41
+2775.0,46.250,2698.6,57.71,26.41
+2780.0,46.333,2699.6,57.70,26.42
+2785.0,46.417,2699.2,57.71,26.41
+2790.0,46.500,2699.6,57.70,26.42
+2795.0,46.583,2701.1,57.69,26.41
+2800.0,46.667,2701.1,57.69,26.42
+2805.0,46.750,2702.7,57.67,26.41
+2810.0,46.833,2701.8,57.68,26.40
+2815.0,46.917,2701.1,57.69,26.41
+2820.0,47.000,2704.6,57.65,26.41
+2825.0,47.083,2703.0,57.67,26.42
+2830.0,47.167,2705.9,57.64,26.42
+2835.0,47.250,2707.4,57.62,26.42
+2840.0,47.333,2705.9,57.64,26.44
+2845.0,47.417,2708.1,57.61,26.43
+2850.0,47.500,2707.8,57.62,26.43
+2855.0,47.583,2708.1,57.61,26.43
+2860.0,47.667,2707.4,57.62,26.43
+2865.0,47.750,2707.8,57.62,26.40
+2870.0,47.833,2708.4,57.61,26.41
+2875.0,47.917,2708.1,57.61,26.42
+2880.0,48.000,2708.4,57.61,26.44
+2885.0,48.083,2709.3,57.60,26.42
+2890.0,48.167,2710.6,57.59,26.41
+2895.0,48.250,2711.2,57.58,26.42
+2900.0,48.333,2709.0,57.61,26.43
+2905.0,48.417,2709.0,57.61,26.44
+2910.0,48.500,2710.0,57.60,26.43
+2915.0,48.583,2710.3,57.59,26.42
+2920.0,48.667,2709.3,57.60,26.43
+2925.0,48.750,2709.7,57.60,26.42
+2930.0,48.833,2708.7,57.61,26.42
+2935.0,48.917,2709.7,57.60,26.43
+2940.0,49.000,2710.3,57.59,26.44
+2945.0,49.083,2710.3,57.59,26.43
+2950.0,49.167,2711.5,57.58,26.44
+2955.0,49.250,2713.1,57.56,26.43
+2960.0,49.333,2713.4,57.56,26.42
+2965.0,49.417,2715.0,57.54,26.43
+2970.0,49.500,2717.9,57.51,26.43
+2975.0,49.583,2715.3,57.54,26.43
+2980.0,49.667,2714.7,57.55,26.42
+2985.0,49.750,2717.6,57.52,26.41
+2990.0,49.833,2718.5,57.51,26.43
+2995.0,49.917,2714.1,57.55,26.42
+3000.0,50.000,2716.0,57.53,26.42
+3005.0,50.083,2719.8,57.50,26.41
+3010.0,50.167,2720.4,57.49,26.42
+3015.0,50.250,2721.3,57.48,26.42
+3020.0,50.333,2722.0,57.47,26.42
+3025.0,50.417,2721.7,57.48,26.42
+3030.0,50.500,2721.0,57.48,26.42
+3035.0,50.583,2720.7,57.49,26.42
+3040.0,50.667,2720.1,57.49,26.42
+3045.0,50.750,2721.7,57.48,26.43
+3050.0,50.833,2720.1,57.49,26.43
+3055.0,50.917,2720.4,57.49,26.42
+3060.0,51.000,2721.3,57.48,26.44
+3065.0,51.083,2720.4,57.49,26.43
+3070.0,51.167,2722.9,57.46,26.43
+3075.0,51.250,2723.2,57.46,26.42
+3080.0,51.333,2722.3,57.47,26.42
+3085.0,51.417,2724.2,57.45,26.42
+3090.0,51.500,2723.2,57.46,26.43
+3095.0,51.583,2722.0,57.47,26.44
+3100.0,51.667,2723.6,57.46,26.43
+3105.0,51.750,2723.9,57.45,26.43
+3110.0,51.833,2723.9,57.45,26.42
+3115.0,51.917,2724.5,57.45,26.44
+3120.0,52.000,2725.1,57.44,26.42
+3125.0,52.083,2726.4,57.43,26.43
+3130.0,52.167,2725.5,57.44,26.42
+3135.0,52.250,2726.4,57.43,26.43
+3140.0,52.333,2731.8,57.37,26.43
+3145.0,52.417,2727.4,57.42,26.43
+3150.0,52.500,2728.3,57.41,26.43
+3155.0,52.583,2729.6,57.40,26.42
+3160.0,52.667,2728.3,57.41,26.42
+3165.0,52.750,2729.3,57.40,26.43
+3170.0,52.833,2729.3,57.40,26.42
+3175.0,52.917,2729.9,57.39,26.44
+3180.0,53.000,2730.2,57.39,26.43
+3185.0,53.083,2731.2,57.38,26.43
+3190.0,53.167,2730.5,57.39,26.42
+3195.0,53.250,2731.8,57.37,26.42
+3200.0,53.333,2731.2,57.38,26.42
+3205.0,53.417,2731.8,57.37,26.42
+3210.0,53.500,2730.8,57.38,26.43
+3215.0,53.583,2732.7,57.36,26.43
+3220.0,53.667,2731.8,57.37,26.43
+3225.0,53.750,2734.3,57.35,26.43
+3230.0,53.833,2733.4,57.36,26.43
+3235.0,53.917,2735.0,57.34,26.43
+3240.0,54.000,2735.6,57.33,26.43
+3245.0,54.083,2735.9,57.33,26.43
+3250.0,54.167,2736.6,57.33,26.43
+3255.0,54.250,2736.6,57.33,26.44
+3260.0,54.333,2736.2,57.33,26.43
+3265.0,54.417,2737.8,57.31,26.44
+3270.0,54.500,2736.9,57.32,26.43
+3275.0,54.583,2741.0,57.28,26.42
+3280.0,54.667,2743.2,57.26,26.43
+3285.0,54.750,2740.7,57.28,26.44
+3290.0,54.833,2741.6,57.27,26.43
+3295.0,54.917,2743.5,57.25,26.42
+3300.0,55.000,2742.3,57.27,26.44
+3305.0,55.083,2742.3,57.27,26.45
+3310.0,55.167,2741.6,57.27,26.44
+3315.0,55.250,2739.1,57.30,26.44
+3320.0,55.333,2739.7,57.29,26.44
+3325.0,55.417,2738.5,57.31,26.44
+3330.0,55.500,2739.7,57.29,26.44
+3335.0,55.583,2741.6,57.27,26.43
+3340.0,55.667,2741.3,57.28,26.42
+3345.0,55.750,2741.0,57.28,26.44
+3350.0,55.833,2740.4,57.29,26.44
+3355.0,55.917,2742.6,57.26,26.44
+3360.0,56.000,2746.7,57.22,26.45
+3365.0,56.083,2745.4,57.24,26.45
+3370.0,56.167,2746.1,57.23,26.45
+3375.0,56.250,2743.9,57.25,26.45
+3380.0,56.333,2747.7,57.21,26.45
+3385.0,56.417,2746.7,57.22,26.45
+3390.0,56.500,2746.4,57.23,26.45
+3395.0,56.583,2748.9,57.20,26.45
+3400.0,56.667,2749.3,57.20,26.45
+3405.0,56.750,2750.8,57.18,26.45
+3410.0,56.833,2751.5,57.18,26.46
+3415.0,56.917,2751.2,57.18,26.46
+3420.0,57.000,2750.2,57.19,26.46
+3425.0,57.083,2750.2,57.19,26.46
+3430.0,57.167,2751.5,57.18,26.46
+3435.0,57.250,2751.8,57.17,26.46
+3440.0,57.333,2749.3,57.20,26.46
+3445.0,57.417,2751.2,57.18,26.46
+3450.0,57.500,2749.3,57.20,26.46
+3455.0,57.583,2751.5,57.18,26.46
+3460.0,57.667,2751.8,57.17,26.46
+3465.0,57.750,2751.2,57.18,26.46
+3470.0,57.833,2753.1,57.16,26.47
+3475.0,57.917,2751.5,57.18,26.46
+3480.0,58.000,2754.0,57.15,26.46
+3485.0,58.083,2752.4,57.17,26.47
+3490.0,58.167,2752.4,57.17,26.46
+3495.0,58.250,2751.5,57.18,26.46
+3500.0,58.333,2751.8,57.17,26.46
+3505.0,58.417,2754.0,57.15,26.47
+3510.0,58.500,2754.0,57.15,26.47
+3515.0,58.583,2757.5,57.11,26.47
+3520.0,58.667,2755.3,57.14,26.48
+3525.0,58.750,2757.8,57.11,26.50
+3530.0,58.833,2757.8,57.11,26.49
+3535.0,58.917,2758.8,57.10,26.48
+3540.0,59.000,2757.5,57.11,26.48
+3545.0,59.083,2759.1,57.10,26.47
+3550.0,59.167,2756.9,57.12,26.47
+3555.0,59.250,2757.2,57.12,26.46
+3560.0,59.333,2757.2,57.12,26.46
+3565.0,59.417,2758.2,57.11,26.45
+3570.0,59.500,2756.9,57.12,26.46
+3575.0,59.583,2758.5,57.10,26.45
+3580.0,59.667,2759.4,57.10,26.44
+3585.0,59.750,2760.1,57.09,26.45
+3590.0,59.833,2760.7,57.08,26.45
+3595.0,59.917,2760.4,57.09,26.45
+3600.0,60.000,2761.3,57.08,26.46
+3605.0,60.083,2759.7,57.09,26.47
+3610.0,60.167,2761.0,57.08,26.49
+3615.0,60.250,2762.6,57.06,26.50
+3620.0,60.333,2761.0,57.08,26.50
+3625.0,60.417,2763.2,57.06,26.48
+3630.0,60.500,2763.6,57.05,26.47
+3635.0,60.583,2762.3,57.07,26.46
+3640.0,60.667,2764.2,57.05,26.47
+3645.0,60.750,2764.8,57.04,26.47
+3650.0,60.833,2766.1,57.03,26.47
+3655.0,60.917,2766.1,57.03,26.48
+3660.0,61.000,2766.8,57.02,26.49
+3665.0,61.083,2766.1,57.03,26.51
+3670.0,61.167,2769.6,56.99,26.50
+3675.0,61.250,2770.3,56.99,26.50
+3680.0,61.333,2769.0,57.00,26.51
+3685.0,61.417,2769.9,56.99,26.51
+3690.0,61.500,2769.6,56.99,26.52
+3695.0,61.583,2769.9,56.99,26.50
+3700.0,61.667,2770.6,56.98,26.51
+3705.0,61.750,2770.9,56.98,26.49
+3710.0,61.833,2773.1,56.96,26.49
+3715.0,61.917,2771.2,56.98,26.49
+3720.0,62.000,2771.2,56.98,26.51
+3725.0,62.083,2772.5,56.97,26.50
+3730.0,62.167,2772.2,56.97,26.48
+3735.0,62.250,2772.2,56.97,26.49
+3740.0,62.333,2772.8,56.96,26.50
+3745.0,62.417,2772.5,56.97,26.49
+3750.0,62.500,2773.8,56.95,26.47
+3755.0,62.583,2775.4,56.94,26.47
+3760.0,62.667,2774.7,56.94,26.47
+3765.0,62.750,2778.6,56.90,26.48
+3770.0,62.833,2776.6,56.92,26.49
+3775.0,62.917,2779.8,56.89,26.48
+3780.0,63.000,2778.9,56.90,26.47
+3785.0,63.083,2780.2,56.89,26.48
+3790.0,63.167,2782.4,56.87,26.48
+3795.0,63.250,2785.6,56.84,26.49
+3800.0,63.333,2783.3,56.86,26.46
+3805.0,63.417,2782.1,56.87,26.46
+3810.0,63.500,2782.1,56.87,26.46
+3815.0,63.583,2782.7,56.86,26.45
+3820.0,63.667,2781.7,56.87,26.43
+3825.0,63.750,2782.1,56.87,26.43
+3830.0,63.833,2784.3,56.85,26.43
+3835.0,63.917,2784.6,56.84,26.44
+3840.0,64.000,2784.0,56.85,26.44
+3845.0,64.083,2782.7,56.86,26.45
+3850.0,64.167,2784.9,56.84,26.45
+3855.0,64.250,2784.3,56.85,26.46
+3860.0,64.333,2783.7,56.85,26.46
+3865.0,64.417,2785.3,56.84,26.45
+3870.0,64.500,2784.0,56.85,26.45
+3875.0,64.583,2784.6,56.84,26.46
+3880.0,64.667,2784.0,56.85,26.46
+3885.0,64.750,2784.9,56.84,26.47
+3890.0,64.833,2785.6,56.84,26.49
+3895.0,64.917,2785.9,56.83,26.48
+3900.0,65.000,2785.3,56.84,26.49
+3905.0,65.083,2787.2,56.82,26.46
+3910.0,65.167,2786.5,56.83,26.45
+3915.0,65.250,2786.5,56.83,26.45
+3920.0,65.333,2787.2,56.82,26.45
+3925.0,65.417,2786.2,56.83,26.45
+3930.0,65.500,2787.2,56.82,26.44
+3935.0,65.583,2787.5,56.82,26.45
+3940.0,65.667,2788.8,56.80,26.46
+3945.0,65.750,2790.7,56.78,26.45
+3950.0,65.833,2788.5,56.81,26.46
+3955.0,65.917,2790.4,56.79,26.45
+3960.0,66.000,2791.0,56.78,26.46
+3965.0,66.083,2791.0,56.78,26.46
+3970.0,66.167,2791.3,56.78,26.46
+3975.0,66.250,2790.7,56.78,26.46
+3980.0,66.333,2791.7,56.78,26.46
+3985.0,66.417,2794.9,56.74,26.46
+3990.0,66.500,2792.0,56.77,26.45
+3995.0,66.583,2794.9,56.74,26.45
+4000.0,66.667,2795.8,56.73,26.46
+4005.0,66.750,2797.1,56.72,26.45
+4010.0,66.833,2798.1,56.71,26.45
+4015.0,66.917,2797.4,56.72,26.46
+4020.0,67.000,2796.5,56.73,26.46
+4025.0,67.083,2797.1,56.72,26.46
+4030.0,67.167,2796.8,56.72,26.47
+4035.0,67.250,2797.7,56.72,26.48
+4040.0,67.333,2793.9,56.75,26.48
+4045.0,67.417,2795.8,56.73,26.48
+4050.0,67.500,2793.9,56.75,26.47
+4055.0,67.583,2793.6,56.76,26.49
+4060.0,67.667,2797.4,56.72,26.47
+4065.0,67.750,2796.8,56.72,26.48
+4070.0,67.833,2796.1,56.73,26.48
+4075.0,67.917,2796.8,56.72,26.48
+4080.0,68.000,2799.3,56.70,26.47
+4085.0,68.083,2798.7,56.71,26.47
+4090.0,68.167,2799.0,56.70,26.47
+4095.0,68.250,2799.0,56.70,26.48
+4100.0,68.333,2799.7,56.70,26.48
+4105.0,68.417,2798.4,56.71,26.50
+4110.0,68.500,2798.7,56.71,26.50
+4115.0,68.583,2800.9,56.68,26.51
+4120.0,68.667,2799.3,56.70,26.50
+4125.0,68.750,2802.5,56.67,26.49
+4130.0,68.833,2801.9,56.67,26.50
+4135.0,68.917,2805.1,56.64,26.50
+4140.0,69.000,2805.4,56.64,26.50
+4145.0,69.083,2804.8,56.65,26.50
+4150.0,69.167,2805.4,56.64,26.50
+4155.0,69.250,2808.0,56.61,26.51
+4160.0,69.333,2807.4,56.62,26.51
+4165.0,69.417,2807.7,56.62,26.51
+4170.0,69.500,2806.4,56.63,26.50
+4175.0,69.583,2807.0,56.62,26.51
+4180.0,69.667,2806.7,56.63,26.52
+4185.0,69.750,2806.7,56.63,26.51
+4190.0,69.833,2806.1,56.63,26.50
+4195.0,69.917,2808.3,56.61,26.50
+4200.0,70.000,2809.3,56.60,26.51
+4205.0,70.083,2808.3,56.61,26.51
+4210.0,70.167,2807.4,56.62,26.52
+4215.0,70.250,2807.7,56.62,26.51
+4220.0,70.333,2809.9,56.60,26.52
+4225.0,70.417,2806.7,56.63,26.53
+4230.0,70.500,2811.2,56.58,26.52
+4235.0,70.583,2810.9,56.59,26.51
+4240.0,70.667,2810.2,56.59,26.51
+4245.0,70.750,2808.3,56.61,26.52
+4250.0,70.833,2810.2,56.59,26.51
+4255.0,70.917,2811.2,56.58,26.51
+4260.0,71.000,2809.9,56.60,26.51
+4265.0,71.083,2811.8,56.58,26.51
+4270.0,71.167,2813.8,56.56,26.51
+4275.0,71.250,2813.4,56.56,26.52
+4280.0,71.333,2814.1,56.55,26.54
+4285.0,71.417,2813.4,56.56,26.53
+4290.0,71.500,2815.7,56.54,26.53
+4295.0,71.583,2817.9,56.52,26.52
+4300.0,71.667,2816.7,56.53,26.53
+4305.0,71.750,2816.0,56.54,26.53
+4310.0,71.833,2816.0,56.54,26.53
+4315.0,71.917,2817.6,56.52,26.52
+4320.0,72.000,2816.7,56.53,26.53
+4325.0,72.083,2816.3,56.53,26.53
+4330.0,72.167,2816.7,56.53,26.53
+4335.0,72.250,2817.6,56.52,26.52
+4340.0,72.333,2817.0,56.53,26.53
+4345.0,72.417,2816.3,56.53,26.54
+4350.0,72.500,2817.3,56.52,26.54
+4355.0,72.583,2817.3,56.52,26.55
+4360.0,72.667,2817.9,56.52,26.54
+4365.0,72.750,2818.6,56.51,26.53
+4370.0,72.833,2818.3,56.51,26.53
+4375.0,72.917,2820.8,56.49,26.53
+4380.0,73.000,2820.2,56.50,26.53
+4385.0,73.083,2820.8,56.49,26.54
+4390.0,73.167,2818.9,56.51,26.54
+4395.0,73.250,2820.5,56.49,26.53
+4400.0,73.333,2821.5,56.48,26.53
+4405.0,73.417,2821.2,56.49,26.51
+4410.0,73.500,2821.2,56.49,26.52
+4415.0,73.583,2821.5,56.48,26.52
+4420.0,73.667,2821.8,56.48,26.53
+4425.0,73.750,2822.1,56.48,26.52
+4430.0,73.833,2820.2,56.50,26.54
+4435.0,73.917,2822.1,56.48,26.53
+4440.0,74.000,2821.8,56.48,26.54
+4445.0,74.083,2824.0,56.46,26.54
+4450.0,74.167,2824.7,56.45,26.54
+4455.0,74.250,2826.3,56.44,26.53
+4460.0,74.333,2825.3,56.44,26.54
+4465.0,74.417,2825.3,56.44,26.55
+4470.0,74.500,2826.0,56.44,26.55
+4475.0,74.583,2825.0,56.45,26.54
+4480.0,74.667,2826.6,56.43,26.55
+4485.0,74.750,2827.3,56.43,26.55
+4490.0,74.833,2827.3,56.43,26.54
+4495.0,74.917,2829.8,56.40,26.54
+4500.0,75.000,2830.5,56.39,26.54
+4505.0,75.083,2827.9,56.42,26.53
+4510.0,75.167,2829.8,56.40,26.52
+4515.0,75.250,2826.3,56.44,26.54
+4520.0,75.333,2832.1,56.38,26.54
+4525.0,75.417,2830.5,56.39,26.55
+4530.0,75.500,2833.4,56.37,26.55
+4535.0,75.583,2833.4,56.37,26.55
+4540.0,75.667,2835.3,56.35,26.56
+4545.0,75.750,2835.0,56.35,26.55
+4550.0,75.833,2837.2,56.33,26.54
+4555.0,75.917,2836.0,56.34,26.55
+4560.0,76.000,2835.0,56.35,26.54
+4565.0,76.083,2835.6,56.34,26.54
+4570.0,76.167,2836.3,56.34,26.55
+4575.0,76.250,2836.0,56.34,26.54
+4580.0,76.333,2836.3,56.34,26.54
+4585.0,76.417,2836.3,56.34,26.55
+4590.0,76.500,2836.6,56.34,26.54
+4595.0,76.583,2837.2,56.33,26.54
+4600.0,76.667,2838.2,56.32,26.54
+4605.0,76.750,2837.6,56.33,26.54
+4610.0,76.833,2839.8,56.30,26.55
+4615.0,76.917,2838.5,56.32,26.55
+4620.0,77.000,2838.2,56.32,26.56
+4625.0,77.083,2841.4,56.29,26.56
+4630.0,77.167,2843.7,56.27,26.56
+4635.0,77.250,2844.0,56.26,26.56
+4640.0,77.333,2845.0,56.25,26.56
+4645.0,77.417,2845.9,56.25,26.55
+4650.0,77.500,2843.4,56.27,26.55
+4655.0,77.583,2843.4,56.27,26.54
+4660.0,77.667,2843.7,56.27,26.55
+4665.0,77.750,2843.0,56.27,26.54
+4670.0,77.833,2844.0,56.26,26.54
+4675.0,77.917,2844.7,56.26,26.54
+4680.0,78.000,2846.9,56.24,26.54
+4685.0,78.083,2844.0,56.26,26.54
+4690.0,78.167,2842.1,56.28,26.54
+4695.0,78.250,2840.8,56.30,26.55
+4700.0,78.333,2841.8,56.29,26.55
+4705.0,78.417,2843.7,56.27,26.54
+4710.0,78.500,2844.0,56.26,26.54
+4715.0,78.583,2845.6,56.25,26.55
+4720.0,78.667,2846.9,56.24,26.55
+4725.0,78.750,2847.2,56.23,26.55
+4730.0,78.833,2849.8,56.21,26.54
+4735.0,78.917,2848.9,56.22,26.54
+4740.0,79.000,2848.9,56.22,26.54
+4745.0,79.083,2848.9,56.22,26.54
+4750.0,79.167,2851.4,56.19,26.53
+4755.0,79.250,2851.1,56.20,26.54
+4760.0,79.333,2849.8,56.21,26.54
+4765.0,79.417,2849.2,56.21,26.54
+4770.0,79.500,2850.1,56.20,26.54
+4775.0,79.583,2852.7,56.18,26.54
+4780.0,79.667,2851.4,56.19,26.54
+4785.0,79.750,2850.8,56.20,26.54
+4790.0,79.833,2851.8,56.19,26.53
+4795.0,79.917,2850.5,56.20,26.54
+4800.0,80.000,2852.4,56.18,26.53
+4805.0,80.083,2851.8,56.19,26.53
+4810.0,80.167,2854.3,56.16,26.53
+4815.0,80.250,2855.0,56.16,26.54
+4820.0,80.333,2856.0,56.15,26.55
+4825.0,80.417,2853.7,56.17,26.54
+4830.0,80.500,2855.0,56.16,26.54
+4835.0,80.583,2856.0,56.15,26.55
+4840.0,80.667,2854.3,56.16,26.55
+4845.0,80.750,2855.0,56.16,26.54
+4850.0,80.833,2855.6,56.15,26.54
+4855.0,80.917,2858.9,56.12,26.53
+4860.0,81.000,2856.3,56.15,26.53
+4865.0,81.083,2857.9,56.13,26.53
+4870.0,81.167,2858.9,56.12,26.54
+4875.0,81.250,2859.2,56.12,26.54
+4880.0,81.333,2859.2,56.12,26.53
+4885.0,81.417,2861.1,56.10,26.54
+4890.0,81.500,2860.2,56.11,26.54
+4895.0,81.583,2861.1,56.10,26.54
+4900.0,81.667,2861.5,56.10,26.54
+4905.0,81.750,2862.4,56.09,26.54
+4910.0,81.833,2862.1,56.09,26.54
+4915.0,81.917,2861.5,56.10,26.54
+4920.0,82.000,2859.8,56.11,26.54
+4925.0,82.083,2862.1,56.09,26.55
+4930.0,82.167,2860.2,56.11,26.55
+4935.0,82.250,2859.8,56.11,26.54
+4940.0,82.333,2860.2,56.11,26.54
+4945.0,82.417,2862.1,56.09,26.55
+4950.0,82.500,2861.8,56.09,26.55
+4955.0,82.583,2862.1,56.09,26.55
+4960.0,82.667,2863.4,56.08,26.55
+4965.0,82.750,2864.7,56.06,26.55
+4970.0,82.833,2863.7,56.07,26.55
+4975.0,82.917,2862.7,56.08,26.55
+4980.0,83.000,2864.7,56.06,26.55
+4985.0,83.083,2866.0,56.05,26.55
+4990.0,83.167,2863.7,56.07,26.55
+4995.0,83.250,2864.0,56.07,26.55
+5000.0,83.333,2866.6,56.05,26.55
+5005.0,83.417,2866.0,56.05,26.54
+5010.0,83.500,2867.0,56.04,26.55
+5015.0,83.583,2868.2,56.03,26.55
+5020.0,83.667,2867.9,56.03,26.56
+5025.0,83.750,2867.9,56.03,26.57
+5030.0,83.833,2867.6,56.04,26.58
+5035.0,83.917,2869.9,56.02,26.56
+5040.0,84.000,2871.5,56.00,26.56
+5045.0,84.083,2868.2,56.03,26.57
+5050.0,84.167,2869.9,56.02,26.57
+5055.0,84.250,2870.8,56.01,26.56
+5060.0,84.333,2871.5,56.00,26.56
+5065.0,84.417,2871.8,56.00,26.58
+5070.0,84.500,2873.1,55.98,26.58
+5075.0,84.583,2870.8,56.01,26.58
+5080.0,84.667,2875.1,55.97,26.59
+5085.0,84.750,2875.1,55.97,26.58
+5090.0,84.833,2873.8,55.98,26.58
+5095.0,84.917,2875.1,55.97,26.59
+5100.0,85.000,2875.4,55.96,26.59
+5105.0,85.083,2875.7,55.96,26.58
+5110.0,85.167,2875.7,55.96,26.60
+5115.0,85.250,2874.7,55.97,26.57
+5120.0,85.333,2876.7,55.95,26.58
+5125.0,85.417,2877.3,55.94,26.57
+5130.0,85.500,2878.3,55.94,26.58
+5135.0,85.583,2879.6,55.92,26.58
+5140.0,85.667,2879.3,55.93,26.58
+5145.0,85.750,2880.2,55.92,26.57
+5150.0,85.833,2877.0,55.95,26.59
+5155.0,85.917,2877.6,55.94,26.58
+5160.0,86.000,2878.9,55.93,26.59
+5165.0,86.083,2878.3,55.94,26.60
+5170.0,86.167,2880.2,55.92,26.59
+5175.0,86.250,2878.9,55.93,26.57
+5180.0,86.333,2878.9,55.93,26.58
+5185.0,86.417,2879.6,55.92,26.58
+5190.0,86.500,2879.6,55.92,26.59
+5195.0,86.583,2880.9,55.91,26.60
+5200.0,86.667,2883.8,55.88,26.59
+5205.0,86.750,2884.1,55.88,26.60
+5210.0,86.833,2882.8,55.89,26.60
+5215.0,86.917,2885.8,55.86,26.60
+5220.0,87.000,2884.1,55.88,26.60
+5225.0,87.083,2884.5,55.88,26.61
+5230.0,87.167,2883.8,55.88,26.60
+5235.0,87.250,2885.1,55.87,26.59
+5240.0,87.333,2884.8,55.87,26.60
+5245.0,87.417,2884.5,55.88,26.59
+5250.0,87.500,2885.8,55.86,26.59
+5255.0,87.583,2887.1,55.85,26.59
+5260.0,87.667,2886.7,55.85,26.58
+5265.0,87.750,2890.0,55.82,26.57
+5270.0,87.833,2888.7,55.84,26.58
+5275.0,87.917,2887.7,55.85,26.60
+5280.0,88.000,2889.7,55.83,26.60
+5285.0,88.083,2885.8,55.86,26.62
+5290.0,88.167,2891.0,55.81,26.62
+5295.0,88.250,2890.6,55.82,26.60
+5300.0,88.333,2889.7,55.83,26.61
+5305.0,88.417,2890.3,55.82,26.61
+5310.0,88.500,2891.0,55.81,26.60
+5315.0,88.583,2890.3,55.82,26.60
+5320.0,88.667,2892.6,55.80,26.59
+5325.0,88.750,2893.5,55.79,26.59
+5330.0,88.833,2891.9,55.81,26.60
+5335.0,88.917,2894.8,55.78,26.60
+5340.0,89.000,2894.8,55.78,26.60
+5345.0,89.083,2891.3,55.81,26.62
+5350.0,89.167,2896.2,55.77,26.61
+5355.0,89.250,2895.2,55.77,26.62
+5360.0,89.333,2894.5,55.78,26.61
+5365.0,89.417,2895.8,55.77,26.60
+5370.0,89.500,2897.8,55.75,26.58
+5375.0,89.583,2897.8,55.75,26.59
+5380.0,89.667,2897.5,55.75,26.59
+5385.0,89.750,2897.1,55.76,26.58
+5390.0,89.833,2898.1,55.75,26.58
+5395.0,89.917,2897.5,55.75,26.59
+5400.0,90.000,2897.8,55.75,26.58
+5405.0,90.083,2898.8,55.74,26.59
+5410.0,90.167,2898.4,55.74,26.59
+5415.0,90.250,2899.4,55.73,26.59
+5420.0,90.333,2899.1,55.74,26.61
+5425.0,90.417,2901.4,55.72,26.59
+5430.0,90.500,2899.4,55.73,26.61
+5435.0,90.583,2900.7,55.72,26.60
+5440.0,90.667,2901.7,55.71,26.59
+5445.0,90.750,2902.7,55.70,26.60
+5450.0,90.833,2900.7,55.72,26.61
+5455.0,90.917,2902.0,55.71,26.59
+5460.0,91.000,2901.4,55.72,26.60
+5465.0,91.083,2901.7,55.71,26.60
+5470.0,91.167,2904.0,55.69,26.60
+5475.0,91.250,2904.3,55.69,26.61
+5480.0,91.333,2901.7,55.71,26.60
+5485.0,91.417,2905.3,55.68,26.59
+5490.0,91.500,2904.3,55.69,26.61
+5495.0,91.583,2907.2,55.66,26.60
+5500.0,91.667,2905.9,55.67,26.58
+5505.0,91.750,2905.9,55.67,26.60
+5510.0,91.833,2907.2,55.66,26.60
+5515.0,91.917,2909.5,55.64,26.59
+5520.0,92.000,2910.8,55.63,26.60
+5525.0,92.083,2910.5,55.63,26.60
+5530.0,92.167,2909.2,55.64,26.59
+5535.0,92.250,2909.2,55.64,26.59
+5540.0,92.333,2911.4,55.62,26.59
+5545.0,92.417,2910.1,55.63,26.60
+5550.0,92.500,2907.5,55.66,26.60
+5555.0,92.583,2912.4,55.61,26.60
+5560.0,92.667,2908.8,55.65,26.61
+5565.0,92.750,2910.8,55.63,26.59
+5570.0,92.833,2913.1,55.61,26.60
+5575.0,92.917,2910.1,55.63,26.60
+5580.0,93.000,2911.1,55.62,26.59
+5585.0,93.083,2910.5,55.63,26.59
+5590.0,93.167,2911.4,55.62,26.59
+5595.0,93.250,2911.1,55.62,26.59
+5600.0,93.333,2913.4,55.60,26.59
+5605.0,93.417,2913.7,55.60,26.59
+5610.0,93.500,2915.4,55.58,26.59
+5615.0,93.583,2913.4,55.60,26.61
+5620.0,93.667,2914.4,55.59,26.61
+5625.0,93.750,2915.4,55.58,26.61
+5630.0,93.833,2914.7,55.59,26.62
+5635.0,93.917,2916.3,55.58,26.61
+5640.0,94.000,2915.4,55.58,26.62
+5645.0,94.083,2913.4,55.60,26.63
+5650.0,94.167,2915.7,55.58,26.61
+5655.0,94.250,2915.4,55.58,26.61
+5660.0,94.333,2917.0,55.57,26.61
+5665.0,94.417,2917.3,55.57,26.61
+5670.0,94.500,2917.3,55.57,26.61
+5675.0,94.583,2917.0,55.57,26.62
+5680.0,94.667,2919.9,55.54,26.63
+5685.0,94.750,2918.6,55.55,26.63
+5690.0,94.833,2919.3,55.55,26.63
+5695.0,94.917,2919.3,55.55,26.64
+5700.0,95.000,2921.9,55.52,26.64
+5705.0,95.083,2919.9,55.54,26.64
+5710.0,95.167,2922.5,55.52,26.63
+5715.0,95.250,2922.2,55.52,26.64
+5720.0,95.333,2921.9,55.52,26.64
+5725.0,95.417,2920.3,55.54,26.63
+5730.0,95.500,2924.8,55.50,26.63
+5735.0,95.583,2923.8,55.51,26.64
+5740.0,95.667,2924.8,55.50,26.64
+5745.0,95.750,2924.8,55.50,26.64
+5750.0,95.833,2925.2,55.49,26.64
+5755.0,95.917,2927.4,55.47,26.64
+5760.0,96.000,2925.5,55.49,26.63
+5765.0,96.083,2928.7,55.46,26.63
+5770.0,96.167,2929.1,55.46,26.63
+5775.0,96.250,2930.1,55.45,26.62
+5780.0,96.333,2928.7,55.46,26.63
+5785.0,96.417,2930.7,55.44,26.63
+5790.0,96.500,2931.4,55.43,26.63
+5795.0,96.583,2930.7,55.44,26.63
+5800.0,96.667,2931.0,55.44,26.63
+5805.0,96.750,2928.4,55.46,26.64
+5810.0,96.833,2930.7,55.44,26.63
+5815.0,96.917,2928.7,55.46,26.64
+5820.0,97.000,2930.4,55.44,26.64
+5825.0,97.083,2929.4,55.45,26.63
+5830.0,97.167,2931.4,55.43,26.63
+5835.0,97.250,2930.4,55.44,26.64
+5840.0,97.333,2931.0,55.44,26.65
+5845.0,97.417,2934.6,55.40,26.65
+5850.0,97.500,2933.0,55.42,26.64
+5855.0,97.583,2932.3,55.43,26.66
+5860.0,97.667,2933.6,55.41,26.66
+5865.0,97.750,2935.0,55.40,26.66
+5870.0,97.833,2933.3,55.42,26.66
+5875.0,97.917,2934.3,55.41,26.66
+5880.0,98.000,2932.7,55.42,26.66
+5885.0,98.083,2933.3,55.42,26.67
+5890.0,98.167,2933.0,55.42,26.66
+5895.0,98.250,2934.3,55.41,26.67
+5900.0,98.333,2933.3,55.42,26.67
+5905.0,98.417,2937.9,55.37,26.66
+5910.0,98.500,2934.3,55.41,26.66
+5915.0,98.583,2936.9,55.38,26.68
+5920.0,98.667,2936.9,55.38,26.67
+5925.0,98.750,2940.2,55.35,26.67
+5930.0,98.833,2939.5,55.36,26.67
+5935.0,98.917,2938.2,55.37,26.65
+5940.0,99.000,2939.2,55.36,26.66
+5945.0,99.083,2941.2,55.34,26.66
+5950.0,99.167,2941.2,55.34,26.66
+5955.0,99.250,2939.2,55.36,26.66
+5960.0,99.333,2940.2,55.35,26.67
+5965.0,99.417,2939.5,55.36,26.68
+5970.0,99.500,2939.9,55.36,26.67
+5975.0,99.583,2941.2,55.34,26.68
+5980.0,99.667,2940.8,55.35,26.69
+5985.0,99.750,2942.8,55.33,26.69
+5990.0,99.833,2944.5,55.31,26.70
+5995.0,99.917,2943.5,55.32,26.67
+6000.0,100.000,2944.5,55.31,26.67
+6005.0,100.083,2945.1,55.31,26.69
+6010.0,100.167,2946.4,55.29,26.70
+6015.0,100.250,2944.8,55.31,26.68
+6020.0,100.333,2946.1,55.30,26.68
+6025.0,100.417,2946.4,55.29,26.67
+6030.0,100.500,2947.4,55.29,26.68
+6035.0,100.583,2949.7,55.26,26.69
+6040.0,100.667,2948.1,55.28,26.69
+6045.0,100.750,2947.7,55.28,26.67
+6050.0,100.833,2951.3,55.25,26.68
+6055.0,100.917,2950.4,55.26,26.68
+6060.0,101.000,2949.7,55.26,26.69
+6065.0,101.083,2949.0,55.27,26.69
+6070.0,101.167,2951.3,55.25,26.71
+6075.0,101.250,2952.0,55.24,26.69
+6080.0,101.333,2951.0,55.25,26.69
+6085.0,101.417,2951.0,55.25,26.70
+6090.0,101.500,2952.3,55.24,26.70
+6095.0,101.583,2952.3,55.24,26.70
+6100.0,101.667,2953.3,55.23,26.69
+6105.0,101.750,2955.3,55.21,26.69
+6110.0,101.833,2954.3,55.22,26.70
+6115.0,101.917,2954.3,55.22,26.71
+6120.0,102.000,2953.6,55.23,26.71
+6125.0,102.083,2956.3,55.20,26.71
+6130.0,102.167,2953.6,55.23,26.71
+6135.0,102.250,2954.3,55.22,26.71
+6140.0,102.333,2953.0,55.23,26.70
+6145.0,102.417,2957.2,55.19,26.68
+6150.0,102.500,2958.6,55.18,26.69
+6155.0,102.583,2957.9,55.19,26.70
+6160.0,102.667,2955.9,55.21,26.71
+6165.0,102.750,2954.6,55.22,26.71
+6170.0,102.833,2954.6,55.22,26.70
+6175.0,102.917,2954.3,55.22,26.71
+6180.0,103.000,2957.2,55.19,26.71
+6185.0,103.083,2956.9,55.20,26.71
+6190.0,103.167,2961.2,55.16,26.71
+6195.0,103.250,2961.2,55.16,26.72
+6200.0,103.333,2959.2,55.18,26.71
+6205.0,103.417,2957.9,55.19,26.70
+6210.0,103.500,2958.6,55.18,26.71
+6215.0,103.583,2959.2,55.18,26.71
+6220.0,103.667,2957.9,55.19,26.69
+6225.0,103.750,2960.2,55.17,26.69
+6230.0,103.833,2960.2,55.17,26.68
+6235.0,103.917,2963.5,55.14,26.69
+6240.0,104.000,2964.1,55.13,26.68
+6245.0,104.083,2964.1,55.13,26.71
+6250.0,104.167,2964.1,55.13,26.70
+6255.0,104.250,2963.8,55.13,26.70
+6260.0,104.333,2964.5,55.13,26.70
+6265.0,104.417,2963.5,55.14,26.71
+6270.0,104.500,2964.8,55.13,26.72
+6275.0,104.583,2965.5,55.12,26.69
+6280.0,104.667,2964.5,55.13,26.71
+6285.0,104.750,2965.5,55.12,26.71
+6290.0,104.833,2966.1,55.11,26.71
+6295.0,104.917,2965.5,55.12,26.69
+6300.0,105.000,2966.1,55.11,26.71
+6305.0,105.083,2966.8,55.11,26.69
+6310.0,105.167,2967.1,55.10,26.69
+6315.0,105.250,2968.1,55.09,26.69
+6320.0,105.333,2967.8,55.10,26.68
+6325.0,105.417,2968.1,55.09,26.69
+6330.0,105.500,2969.4,55.08,26.69
+6335.0,105.583,2971.7,55.06,26.69
+6340.0,105.667,2969.7,55.08,26.70
+6345.0,105.750,2970.7,55.07,26.69
+6350.0,105.833,2970.4,55.07,26.69
+6355.0,105.917,2971.0,55.07,26.70
+6360.0,106.000,2971.4,55.06,26.69
+6365.0,106.083,2972.7,55.05,26.70
+6370.0,106.167,2969.7,55.08,26.70
+6375.0,106.250,2970.4,55.07,26.69
+6380.0,106.333,2973.3,55.05,26.69
+6385.0,106.417,2972.4,55.06,26.69
+6390.0,106.500,2976.0,55.02,26.69
+6395.0,106.583,2974.3,55.04,26.68
+6400.0,106.667,2973.0,55.05,26.69
+6405.0,106.750,2972.7,55.05,26.69
+6410.0,106.833,2974.3,55.04,26.69
+6415.0,106.917,2976.3,55.02,26.69
+6420.0,107.000,2973.3,55.05,26.70
+6425.0,107.083,2975.6,55.03,26.68
+6430.0,107.167,2976.3,55.02,26.69
+6435.0,107.250,2974.3,55.04,26.69
+6440.0,107.333,2976.3,55.02,26.70
+6445.0,107.417,2978.9,55.00,26.70
+6450.0,107.500,2977.0,55.01,26.69
+6455.0,107.583,2977.6,55.01,26.69
+6460.0,107.667,2977.6,55.01,26.69
+6465.0,107.750,2978.9,55.00,26.69
+6470.0,107.833,2978.0,55.00,26.69
+6475.0,107.917,2978.9,55.00,26.69
+6480.0,108.000,2980.6,54.98,26.69
+6485.0,108.083,2983.2,54.96,26.69
+6490.0,108.167,2983.2,54.96,26.68
+6495.0,108.250,2982.6,54.96,26.69
+6500.0,108.333,2981.6,54.97,26.70
+6505.0,108.417,2980.9,54.98,26.70
+6510.0,108.500,2983.6,54.95,26.68
+6515.0,108.583,2980.9,54.98,26.69
+6520.0,108.667,2983.9,54.95,26.70
+6525.0,108.750,2982.9,54.96,26.70
+6530.0,108.833,2982.9,54.96,26.69
+6535.0,108.917,2984.9,54.94,26.69
+6540.0,109.000,2983.6,54.95,26.70
+6545.0,109.083,2983.9,54.95,26.70
+6550.0,109.167,2984.5,54.94,26.70
+6555.0,109.250,2984.2,54.95,26.69
+6560.0,109.333,2986.2,54.93,26.69
+6565.0,109.417,2985.9,54.93,26.70
+6570.0,109.500,2984.5,54.94,26.71
+6575.0,109.583,2985.9,54.93,26.71
+6580.0,109.667,2986.5,54.93,26.70
+6585.0,109.750,2987.8,54.91,26.70
+6590.0,109.833,2986.8,54.92,26.70
+6595.0,109.917,2986.8,54.92,26.71
+6600.0,110.000,2988.5,54.91,26.71
+6605.0,110.083,2989.5,54.90,26.70
+6610.0,110.167,2987.8,54.91,26.71
+6615.0,110.250,2988.2,54.91,26.71
+6620.0,110.333,2987.8,54.91,26.71
+6625.0,110.417,2988.8,54.91,26.70
+6630.0,110.500,2989.2,54.90,26.69
+6635.0,110.583,2989.5,54.90,26.69
+6640.0,110.667,2990.8,54.89,26.69
+6645.0,110.750,2992.5,54.87,26.69
+6650.0,110.833,2991.8,54.88,26.68
+6655.0,110.917,2993.4,54.86,26.69
+6660.0,111.000,2988.8,54.91,26.70
+6665.0,111.083,2992.1,54.88,26.71
+6670.0,111.167,2992.8,54.87,26.70
+6675.0,111.250,2997.4,54.83,26.72
+6680.0,111.333,2994.1,54.86,26.71
+6685.0,111.417,2995.1,54.85,26.71
+6690.0,111.500,2996.1,54.84,26.70
+6695.0,111.583,2992.8,54.87,26.71
+6700.0,111.667,2995.1,54.85,26.70
+6705.0,111.750,2992.5,54.87,26.71
+6710.0,111.833,2994.1,54.86,26.70
+6715.0,111.917,2998.7,54.82,26.70
+6720.0,112.000,2998.7,54.82,26.71
+6725.0,112.083,2998.4,54.82,26.70
+6730.0,112.167,2999.7,54.81,26.70
+6735.0,112.250,3002.7,54.78,26.70
+6740.0,112.333,3001.0,54.79,26.70
+6745.0,112.417,2999.7,54.81,26.71
+6750.0,112.500,2999.4,54.81,26.70
+6755.0,112.583,2998.7,54.82,26.70
+6760.0,112.667,2999.7,54.81,26.70
+6765.0,112.750,3000.1,54.80,26.71
+6770.0,112.833,2998.4,54.82,26.72
+6775.0,112.917,3001.0,54.79,26.72
+6780.0,113.000,3001.4,54.79,26.72
+6785.0,113.083,3000.7,54.80,26.72
+6790.0,113.167,3001.7,54.79,26.71
+6795.0,113.250,3001.4,54.79,26.70
+6800.0,113.333,3003.4,54.77,26.71
+6805.0,113.417,3002.7,54.78,26.72
+6810.0,113.500,3005.7,54.75,26.72
+6815.0,113.583,3001.0,54.79,26.72
+6820.0,113.667,3001.7,54.79,26.73
+6825.0,113.750,3002.4,54.78,26.72
+6830.0,113.833,3003.4,54.77,26.72
+6835.0,113.917,3004.7,54.76,26.71
+6840.0,114.000,3006.7,54.74,26.72
+6845.0,114.083,3008.3,54.73,26.72
+6850.0,114.167,3007.3,54.74,26.73
+6855.0,114.250,3005.7,54.75,26.74
+6860.0,114.333,3009.0,54.72,26.73
+6865.0,114.417,3008.6,54.73,26.74
+6870.0,114.500,3007.7,54.73,26.75
+6875.0,114.583,3009.3,54.72,26.74
+6880.0,114.667,3008.6,54.73,26.74
+6885.0,114.750,3007.3,54.74,26.72
+6890.0,114.833,3010.3,54.71,26.73
+6895.0,114.917,3012.0,54.70,26.73
+6900.0,115.000,3009.6,54.72,26.73
+6905.0,115.083,3010.6,54.71,26.73
+6910.0,115.167,3011.6,54.70,26.73
+6915.0,115.250,3012.9,54.69,26.73
+6920.0,115.333,3013.3,54.68,26.72
+6925.0,115.417,3013.9,54.68,26.73
+6930.0,115.500,3013.9,54.68,26.73
+6935.0,115.583,3013.3,54.68,26.72
+6940.0,115.667,3012.6,54.69,26.73
+6945.0,115.750,3012.6,54.69,26.73
+6950.0,115.833,3012.0,54.70,26.74
+6955.0,115.917,3015.3,54.67,26.74
+6960.0,116.000,3014.6,54.67,26.73
+6965.0,116.083,3020.2,54.62,26.73
+6970.0,116.167,3017.9,54.64,26.73
+6975.0,116.250,3018.9,54.63,26.73
+6980.0,116.333,3015.6,54.66,26.73
+6985.0,116.417,3017.6,54.64,26.74
+6990.0,116.500,3018.2,54.64,26.74
+6995.0,116.583,3019.2,54.63,26.74
+7000.0,116.667,3019.9,54.62,26.73
+7005.0,116.750,3020.2,54.62,26.74
+7010.0,116.833,3018.9,54.63,26.75
+7015.0,116.917,3016.3,54.66,26.74
+7020.0,117.000,3018.2,54.64,26.74
+7025.0,117.083,3018.9,54.63,26.74
+7030.0,117.167,3019.2,54.63,26.73
+7035.0,117.250,3021.9,54.61,26.73
+7040.0,117.333,3021.6,54.61,26.73
+7045.0,117.417,3022.9,54.60,26.73
+7050.0,117.500,3023.6,54.59,26.74
+7055.0,117.583,3026.5,54.56,26.74
+7060.0,117.667,3024.9,54.58,26.74
+7065.0,117.750,3025.5,54.57,26.75
+7070.0,117.833,3022.9,54.60,26.75
+7075.0,117.917,3023.6,54.59,26.75
+7080.0,118.000,3023.6,54.59,26.73
+7085.0,118.083,3023.6,54.59,26.73
+7090.0,118.167,3023.9,54.59,26.73
+7095.0,118.250,3023.6,54.59,26.72
+7100.0,118.333,3023.9,54.59,26.73
+7105.0,118.417,3024.5,54.58,26.74
+7110.0,118.500,3027.2,54.56,26.74
+7115.0,118.583,3024.5,54.58,26.74
+7120.0,118.667,3029.5,54.54,26.74
+7125.0,118.750,3030.9,54.53,26.74
+7130.0,118.833,3029.9,54.53,26.74
+7135.0,118.917,3026.2,54.57,26.75
+7140.0,119.000,3025.2,54.58,26.75
+7145.0,119.083,3028.2,54.55,26.76
+7150.0,119.167,3026.2,54.57,26.75
+7155.0,119.250,3029.9,54.53,26.76
+7160.0,119.333,3029.5,54.54,26.77
+7165.0,119.417,3031.8,54.52,26.77
+7170.0,119.500,3031.8,54.52,26.77
+7175.0,119.583,3031.8,54.52,26.77
+7180.0,119.667,3030.9,54.53,26.76
+7185.0,119.750,3031.2,54.52,26.76
+7190.0,119.833,3032.8,54.51,26.76
+7195.0,119.917,3032.5,54.51,26.77
+7200.0,120.000,3033.2,54.50,26.76
+7205.0,120.083,3032.8,54.51,26.77
+7210.0,120.167,3033.8,54.50,26.76
+7215.0,120.250,3033.5,54.50,26.76
+7220.0,120.333,3033.2,54.50,26.77
+7225.0,120.417,3033.8,54.50,26.77
+7230.0,120.500,3033.2,54.50,26.78
+7235.0,120.583,3035.8,54.48,26.77
+7240.0,120.667,3034.8,54.49,26.78
+7245.0,120.750,3037.5,54.47,26.79
+7250.0,120.833,3036.2,54.48,26.78
+7255.0,120.917,3038.5,54.46,26.78
+7260.0,121.000,3040.8,54.44,26.79
+7265.0,121.083,3039.5,54.45,26.78
+7270.0,121.167,3038.8,54.45,26.79
+7275.0,121.250,3038.5,54.46,26.79
+7280.0,121.333,3038.5,54.46,26.79
+7285.0,121.417,3041.2,54.43,26.79
+7290.0,121.500,3039.2,54.45,26.80
+7295.0,121.583,3041.2,54.43,26.81
+7300.0,121.667,3038.5,54.46,26.80
+7305.0,121.750,3041.2,54.43,26.79
+7310.0,121.833,3040.5,54.44,26.78
+7315.0,121.917,3045.1,54.40,26.80
+7320.0,122.000,3040.5,54.44,26.80
+7325.0,122.083,3044.5,54.40,26.79
+7330.0,122.167,3042.8,54.42,26.79
+7335.0,122.250,3043.5,54.41,26.80
+7340.0,122.333,3042.5,54.42,26.80
+7345.0,122.417,3045.8,54.39,26.81
+7350.0,122.500,3043.8,54.41,26.80
+7355.0,122.583,3043.1,54.42,26.80
+7360.0,122.667,3042.5,54.42,26.81
+7365.0,122.750,3044.5,54.40,26.81
+7370.0,122.833,3046.1,54.39,26.81
+7375.0,122.917,3045.5,54.39,26.80
+7380.0,123.000,3047.5,54.38,26.81
+7385.0,123.083,3047.1,54.38,26.81
+7390.0,123.167,3046.1,54.39,26.81
+7395.0,123.250,3045.5,54.39,26.81
+7400.0,123.333,3045.5,54.39,26.82
+7405.0,123.417,3045.8,54.39,26.82
+7410.0,123.500,3047.8,54.37,26.82
+7415.0,123.583,3046.5,54.39,26.82
+7420.0,123.667,3047.1,54.38,26.81
+7425.0,123.750,3048.5,54.37,26.81
+7430.0,123.833,3046.5,54.39,26.81
+7435.0,123.917,3047.1,54.38,26.82
+7440.0,124.000,3047.5,54.38,26.81
+7445.0,124.083,3047.5,54.38,26.82
+7450.0,124.167,3047.5,54.38,26.82
+7455.0,124.250,3049.1,54.36,26.81
+7460.0,124.333,3049.1,54.36,26.83
+7465.0,124.417,3050.5,54.35,26.82
+7470.0,124.500,3049.5,54.36,26.82
+7475.0,124.583,3049.5,54.36,26.83
+7480.0,124.667,3051.8,54.34,26.83
+7485.0,124.750,3053.8,54.32,26.82
+7490.0,124.833,3055.8,54.30,26.83
+7495.0,124.917,3059.1,54.27,26.82
+7500.0,125.000,3059.5,54.27,26.83
+7505.0,125.083,3059.5,54.27,26.84
+7510.0,125.167,3059.1,54.27,26.83
+7515.0,125.250,3061.8,54.25,26.83
+7520.0,125.333,3063.5,54.23,26.83
+7525.0,125.417,3061.8,54.25,26.82
+7530.0,125.500,3060.8,54.26,26.83
+7535.0,125.583,3062.8,54.24,26.82
+7540.0,125.667,3061.8,54.25,26.82
+7545.0,125.750,3059.8,54.27,26.82
+7550.0,125.833,3056.8,54.29,26.84
+7555.0,125.917,3057.8,54.28,26.83
+7560.0,126.000,3058.8,54.28,26.84
+7565.0,126.083,3060.1,54.26,26.83
+7570.0,126.167,3060.8,54.26,26.83
+7575.0,126.250,3062.5,54.24,26.84
+7580.0,126.333,3063.1,54.24,26.84
+7585.0,126.417,3063.1,54.24,26.84
+7590.0,126.500,3063.1,54.24,26.84
+7595.0,126.583,3064.1,54.23,26.83
+7600.0,126.667,3062.8,54.24,26.83
+7605.0,126.750,3064.5,54.23,26.85
+7610.0,126.833,3063.8,54.23,26.84
+7615.0,126.917,3064.8,54.22,26.85
+7620.0,127.000,3064.1,54.23,26.84
+7625.0,127.083,3064.5,54.23,26.85
+7630.0,127.167,3064.8,54.22,26.85
+7635.0,127.250,3065.8,54.21,26.85
+7640.0,127.333,3065.5,54.22,26.84
+7645.0,127.417,3065.8,54.21,26.86
+7650.0,127.500,3067.5,54.20,26.86
+7655.0,127.583,3065.5,54.22,26.85
+7660.0,127.667,3066.1,54.21,26.86
+7665.0,127.750,3068.1,54.19,26.84
+7670.0,127.833,3066.1,54.21,26.84
+7675.0,127.917,3066.5,54.21,26.84
+7680.0,128.000,3066.1,54.21,26.85
+7685.0,128.083,3066.8,54.20,26.86
+7690.0,128.167,3067.8,54.20,26.86
+7695.0,128.250,3067.5,54.20,26.84
+7700.0,128.333,3068.8,54.19,26.85
+7705.0,128.417,3068.8,54.19,26.86
+7710.0,128.500,3068.5,54.19,26.85
+7715.0,128.583,3069.5,54.18,26.85
+7720.0,128.667,3071.1,54.17,26.86
+7725.0,128.750,3069.1,54.18,26.85
+7730.0,128.833,3071.5,54.16,26.86
+7735.0,128.917,3070.1,54.18,26.86
+7740.0,129.000,3072.8,54.15,26.87
+7745.0,129.083,3072.8,54.15,26.85
+7750.0,129.167,3071.5,54.16,26.88
+7755.0,129.250,3070.8,54.17,26.86
+7760.0,129.333,3072.1,54.16,26.86
+7765.0,129.417,3073.8,54.14,26.86
+7770.0,129.500,3075.5,54.13,26.84
+7775.0,129.583,3075.5,54.13,26.87
+7780.0,129.667,3075.5,54.13,26.85
+7785.0,129.750,3076.2,54.12,26.86
+7790.0,129.833,3076.2,54.12,26.85
+7795.0,129.917,3076.8,54.12,26.85
+7800.0,130.000,3076.5,54.12,26.86
+7805.0,130.083,3077.8,54.11,26.86
+7810.0,130.167,3078.5,54.10,26.86
+7815.0,130.250,3077.8,54.11,26.88
+7820.0,130.333,3075.8,54.13,26.87
+7825.0,130.417,3078.8,54.10,26.86
+7830.0,130.500,3077.5,54.11,26.87
+7835.0,130.583,3077.5,54.11,26.86
+7840.0,130.667,3076.8,54.12,26.86
+7845.0,130.750,3078.8,54.10,26.85
+7850.0,130.833,3079.2,54.10,26.86
+7855.0,130.917,3079.2,54.10,26.84
+7860.0,131.000,3077.8,54.11,26.85
+7865.0,131.083,3081.2,54.08,26.87
+7870.0,131.167,3080.5,54.08,26.85
+7875.0,131.250,3079.8,54.09,26.86
+7880.0,131.333,3080.8,54.08,26.84
+7885.0,131.417,3081.8,54.07,26.84
+7890.0,131.500,3081.5,54.08,26.84
+7895.0,131.583,3083.2,54.06,26.86
+7900.0,131.667,3082.5,54.07,26.86
+7905.0,131.750,3082.8,54.06,26.85
+7910.0,131.833,3083.2,54.06,26.86
+7915.0,131.917,3079.8,54.09,26.86
+7920.0,132.000,3082.8,54.06,26.87
+7925.0,132.083,3084.2,54.05,26.85
+7930.0,132.167,3083.2,54.06,26.85
+7935.0,132.250,3082.8,54.06,26.86
+7940.0,132.333,3085.2,54.04,26.86
+7945.0,132.417,3084.2,54.05,26.86
+7950.0,132.500,3084.5,54.05,26.87
+7955.0,132.583,3084.5,54.05,26.86
+7960.0,132.667,3084.9,54.05,26.86
+7965.0,132.750,3085.9,54.04,26.87
+7970.0,132.833,3085.2,54.04,26.86
+7975.0,132.917,3085.2,54.04,26.86
+7980.0,133.000,3089.2,54.01,26.87
+7985.0,133.083,3087.9,54.02,26.87
+7990.0,133.167,3088.9,54.01,26.87
+7995.0,133.250,3089.9,54.00,26.87
+8000.0,133.333,3089.9,54.00,26.87
+8005.0,133.417,3095.9,53.95,26.87
+8010.0,133.500,3098.3,53.93,26.88
+8015.0,133.583,3099.3,53.92,26.87
+8020.0,133.667,3097.6,53.93,26.86
+8025.0,133.750,3097.2,53.94,26.86
+8030.0,133.833,3096.9,53.94,26.87
+8035.0,133.917,3097.2,53.94,26.86
+8040.0,134.000,3097.2,53.94,26.87
+8045.0,134.083,3097.2,53.94,26.87
+8050.0,134.167,3097.9,53.93,26.87
+8055.0,134.250,3097.6,53.93,26.86
+8060.0,134.333,3095.6,53.95,26.87
+8065.0,134.417,3097.9,53.93,26.86
+8070.0,134.500,3097.9,53.93,26.87
+8075.0,134.583,3099.9,53.91,26.87
+8080.0,134.667,3098.3,53.93,26.88
+8085.0,134.750,3099.6,53.92,26.87
+8090.0,134.833,3100.3,53.91,26.87
+8095.0,134.917,3097.9,53.93,26.89
+8100.0,135.000,3098.3,53.93,26.88
+8105.0,135.083,3093.9,53.97,26.87
+8110.0,135.167,3097.2,53.94,26.88
+8115.0,135.250,3097.9,53.93,26.87
+8120.0,135.333,3099.3,53.92,26.87
+8125.0,135.417,3098.9,53.92,26.86
+8130.0,135.500,3100.6,53.91,26.86
+8135.0,135.583,3101.3,53.90,26.87
+8140.0,135.667,3099.9,53.91,26.87
+8145.0,135.750,3101.3,53.90,26.86
+8150.0,135.833,3099.3,53.92,26.87
+8155.0,135.917,3099.9,53.91,26.87
+8160.0,136.000,3099.9,53.91,26.87
+8165.0,136.083,3099.9,53.91,26.86
+8170.0,136.167,3101.3,53.90,26.87
+8175.0,136.250,3102.3,53.89,26.86
+8180.0,136.333,3102.6,53.89,26.88
+8185.0,136.417,3102.3,53.89,26.87
+8190.0,136.500,3103.3,53.88,26.87
+8195.0,136.583,3104.6,53.87,26.87
+8200.0,136.667,3107.3,53.85,26.88
+8205.0,136.750,3107.7,53.85,26.87
+8210.0,136.833,3106.3,53.86,26.88
+8215.0,136.917,3107.0,53.85,26.86
+8220.0,137.000,3107.7,53.85,26.86
+8225.0,137.083,3107.3,53.85,26.87
+8230.0,137.167,3105.6,53.86,26.88
+8235.0,137.250,3108.0,53.84,26.88
+8240.0,137.333,3107.7,53.85,26.88
+8245.0,137.417,3107.0,53.85,26.89
+8250.0,137.500,3109.3,53.83,26.89
+8255.0,137.583,3108.7,53.84,26.87
+8260.0,137.667,3109.0,53.83,26.87
+8265.0,137.750,3110.7,53.82,26.87
+8270.0,137.833,3110.0,53.83,26.88
+8275.0,137.917,3110.3,53.82,26.88
+8280.0,138.000,3110.0,53.83,26.87
+8285.0,138.083,3111.0,53.82,26.88
+8290.0,138.167,3112.7,53.80,26.89
+8295.0,138.250,3112.7,53.80,26.89
+8300.0,138.333,3113.4,53.80,26.89
+8305.0,138.417,3111.7,53.81,26.89
+8310.0,138.500,3114.0,53.79,26.89
+8315.0,138.583,3115.4,53.78,26.89
+8320.0,138.667,3117.7,53.76,26.89
+8325.0,138.750,3116.1,53.77,26.88
+8330.0,138.833,3117.1,53.76,26.89
+8335.0,138.917,3117.1,53.76,26.89
+8340.0,139.000,3117.7,53.76,26.89
+8345.0,139.083,3117.4,53.76,26.90
+8350.0,139.167,3118.7,53.75,26.89
+8355.0,139.250,3118.4,53.75,26.90
+8360.0,139.333,3117.4,53.76,26.90
+8365.0,139.417,3118.7,53.75,26.90
+8370.0,139.500,3116.7,53.77,26.90
+8375.0,139.583,3117.4,53.76,26.89
+8380.0,139.667,3116.4,53.77,26.90
+8385.0,139.750,3119.4,53.74,26.90
+8390.0,139.833,3120.1,53.74,26.90
+8395.0,139.917,3120.8,53.73,26.90
+8400.0,140.000,3119.8,53.74,26.89
+8405.0,140.083,3119.4,53.74,26.89
+8410.0,140.167,3119.1,53.75,26.89
+8415.0,140.250,3118.7,53.75,26.90
+8420.0,140.333,3121.1,53.73,26.90
+8425.0,140.417,3120.4,53.74,26.89
+8430.0,140.500,3122.1,53.72,26.89
+8435.0,140.583,3120.1,53.74,26.90
+8440.0,140.667,3120.8,53.73,26.90
+8445.0,140.750,3122.5,53.72,26.90
+8450.0,140.833,3124.8,53.70,26.89
+8455.0,140.917,3122.5,53.72,26.90
+8460.0,141.000,3124.1,53.70,26.89
+8465.0,141.083,3124.5,53.70,26.90
+8470.0,141.167,3122.8,53.71,26.89
+8475.0,141.250,3123.5,53.71,26.90
+8480.0,141.333,3123.5,53.71,26.90
+8485.0,141.417,3123.5,53.71,26.90
+8490.0,141.500,3125.1,53.69,26.90
+8495.0,141.583,3123.1,53.71,26.91
+8500.0,141.667,3124.8,53.70,26.91
+8505.0,141.750,3124.8,53.70,26.91
+8510.0,141.833,3128.2,53.67,26.89
+8515.0,141.917,3128.2,53.67,26.90
+8520.0,142.000,3131.9,53.64,26.90
+8525.0,142.083,3130.5,53.65,26.90
+8530.0,142.167,3131.2,53.64,26.90
+8535.0,142.250,3132.6,53.63,26.91
+8540.0,142.333,3131.2,53.64,26.90
+8545.0,142.417,3131.2,53.64,26.90
+8550.0,142.500,3134.2,53.62,26.91
+8555.0,142.583,3132.9,53.63,26.91
+8560.0,142.667,3131.9,53.64,26.91
+8565.0,142.750,3131.5,53.64,26.91
+8570.0,142.833,3132.2,53.63,26.91
+8575.0,142.917,3132.2,53.63,26.91
+8580.0,143.000,3132.6,53.63,26.91
+8585.0,143.083,3134.9,53.61,26.90
+8590.0,143.167,3134.2,53.62,26.90
+8595.0,143.250,3134.9,53.61,26.90
+8600.0,143.333,3133.2,53.62,26.90
+8605.0,143.417,3132.6,53.63,26.91
+8610.0,143.500,3133.9,53.62,26.90
+8615.0,143.583,3135.6,53.60,26.90
+8620.0,143.667,3137.6,53.59,26.90
+8625.0,143.750,3135.6,53.60,26.90
+8630.0,143.833,3138.0,53.58,26.90
+8635.0,143.917,3138.3,53.58,26.90
+8640.0,144.000,3137.6,53.59,26.90
+8645.0,144.083,3138.0,53.58,26.90
+8650.0,144.167,3141.7,53.55,26.91
+8655.0,144.250,3139.6,53.57,26.90
+8660.0,144.333,3138.6,53.58,26.90
+8665.0,144.417,3139.6,53.57,26.90
+8670.0,144.500,3139.3,53.57,26.90
+8675.0,144.583,3138.6,53.58,26.91
+8680.0,144.667,3139.0,53.58,26.91
+8685.0,144.750,3140.0,53.57,26.90
+8690.0,144.833,3145.7,53.52,26.90
+8695.0,144.917,3146.7,53.51,26.90
+8700.0,145.000,3144.0,53.53,26.91
+8705.0,145.083,3146.1,53.51,26.91
+8710.0,145.167,3145.4,53.52,26.90
+8715.0,145.250,3144.4,53.53,26.90
+8720.0,145.333,3145.7,53.52,26.91
+8725.0,145.417,3144.4,53.53,26.90
+8730.0,145.500,3142.7,53.54,26.90
+8735.0,145.583,3143.4,53.54,26.90
+8740.0,145.667,3145.4,53.52,26.89
+8745.0,145.750,3145.4,53.52,26.89
+8750.0,145.833,3146.4,53.51,26.89
+8755.0,145.917,3147.1,53.51,26.90
+8760.0,146.000,3147.1,53.51,26.89
+8765.0,146.083,3145.7,53.52,26.90
+8770.0,146.167,3146.7,53.51,26.89
+8775.0,146.250,3145.7,53.52,26.89
+8780.0,146.333,3147.4,53.50,26.90
+8785.0,146.417,3148.8,53.49,26.90
+8790.0,146.500,3149.8,53.48,26.91
+8795.0,146.583,3148.1,53.50,26.91
+8800.0,146.667,3148.8,53.49,26.91
+8805.0,146.750,3147.4,53.50,26.90
+8810.0,146.833,3147.4,53.50,26.91
+8815.0,146.917,3147.7,53.50,26.91
+8820.0,147.000,3149.8,53.48,26.91
+8825.0,147.083,3149.1,53.49,26.91
+8830.0,147.167,3149.1,53.49,26.91
+8835.0,147.250,3148.8,53.49,26.91
+8840.0,147.333,3148.8,53.49,26.91
+8845.0,147.417,3149.8,53.48,26.90
+8850.0,147.500,3149.8,53.48,26.91
+8855.0,147.583,3150.1,53.48,26.91
+8860.0,147.667,3152.8,53.46,26.90
+8865.0,147.750,3152.8,53.46,26.90
+8870.0,147.833,3153.5,53.45,26.89
+8875.0,147.917,3155.5,53.43,26.89
+8880.0,148.000,3153.8,53.45,26.88
+8885.0,148.083,3153.2,53.45,26.88
+8890.0,148.167,3152.8,53.46,26.88
+8895.0,148.250,3155.5,53.43,26.89
+8900.0,148.333,3155.2,53.44,26.89
+8905.0,148.417,3154.5,53.44,26.90
+8910.0,148.500,3154.2,53.44,26.89
+8915.0,148.583,3156.2,53.43,26.89
+8920.0,148.667,3157.6,53.42,26.88
+8925.0,148.750,3155.9,53.43,26.88
+8930.0,148.833,3155.9,53.43,26.89
+8935.0,148.917,3158.2,53.41,26.89
+8940.0,149.000,3158.2,53.41,26.89
+8945.0,149.083,3158.6,53.41,26.89
+8950.0,149.167,3160.6,53.39,26.89
+8955.0,149.250,3159.9,53.40,26.90
+8960.0,149.333,3161.6,53.38,26.90
+8965.0,149.417,3157.9,53.41,26.91
+8970.0,149.500,3161.6,53.38,26.90
+8975.0,149.583,3162.0,53.38,26.90
+8980.0,149.667,3160.6,53.39,26.90
+8985.0,149.750,3164.0,53.36,26.90
+8990.0,149.833,3162.0,53.38,26.90
+8995.0,149.917,3163.3,53.37,26.90
+9000.0,150.000,3164.3,53.36,26.90
+9005.0,150.083,3165.0,53.35,26.90
+9010.0,150.167,3164.3,53.36,26.90
+9015.0,150.250,3164.3,53.36,26.90
+9020.0,150.333,3165.3,53.35,26.90
+9025.0,150.417,3164.7,53.35,26.90
+9030.0,150.500,3165.0,53.35,26.90
+9035.0,150.583,3164.7,53.35,26.90
+9040.0,150.667,3166.4,53.34,26.91
+9045.0,150.750,3166.7,53.34,26.91
+9050.0,150.833,3166.4,53.34,26.91
+9055.0,150.917,3167.7,53.33,26.92
+9060.0,151.000,3168.7,53.32,26.93
+9065.0,151.083,3167.4,53.33,26.91
+9070.0,151.167,3168.4,53.32,26.92
+9075.0,151.250,3167.0,53.33,26.92
+9080.0,151.333,3166.7,53.34,26.91
+9085.0,151.417,3167.4,53.33,26.91
+9090.0,151.500,3169.8,53.31,26.92
+9095.0,151.583,3171.1,53.30,26.92
+9100.0,151.667,3170.1,53.31,26.92
+9105.0,151.750,3169.1,53.32,26.92
+9110.0,151.833,3171.4,53.30,26.93
+9115.0,151.917,3171.4,53.30,26.93
+9120.0,152.000,3169.8,53.31,26.93
+9125.0,152.083,3172.1,53.29,26.93
+9130.0,152.167,3173.5,53.28,26.92
+9135.0,152.250,3173.8,53.28,26.93
+9140.0,152.333,3173.8,53.28,26.92
+9145.0,152.417,3173.8,53.28,26.93
+9150.0,152.500,3173.1,53.28,26.93
+9155.0,152.583,3172.1,53.29,26.94
+9160.0,152.667,3174.8,53.27,26.94
+9165.0,152.750,3177.6,53.25,26.94
+9170.0,152.833,3174.8,53.27,26.94
+9175.0,152.917,3176.2,53.26,26.94
+9180.0,153.000,3180.3,53.22,26.94
+9185.0,153.083,3176.2,53.26,26.94
+9190.0,153.167,3177.6,53.25,26.94
+9195.0,153.250,3176.9,53.25,26.93
+9200.0,153.333,3178.2,53.24,26.93
+9205.0,153.417,3178.6,53.24,26.94
+9210.0,153.500,3177.9,53.24,26.93
+9215.0,153.583,3178.2,53.24,26.93
+9220.0,153.667,3179.6,53.23,26.92
+9225.0,153.750,3179.9,53.23,26.93
+9230.0,153.833,3179.6,53.23,26.93
+9235.0,153.917,3179.3,53.23,26.90
+9240.0,154.000,3180.6,53.22,26.89
+9245.0,154.083,3181.3,53.21,26.88
+9250.0,154.167,3181.0,53.22,26.89
+9255.0,154.250,3180.6,53.22,26.91
+9260.0,154.333,3180.6,53.22,26.90
+9265.0,154.417,3182.6,53.20,26.90
+9270.0,154.500,3184.0,53.19,26.89
+9275.0,154.583,3182.0,53.21,26.90
+9280.0,154.667,3182.3,53.20,26.91
+9285.0,154.750,3184.0,53.19,26.92
+9290.0,154.833,3183.3,53.20,26.92
+9295.0,154.917,3185.0,53.18,26.92
+9300.0,155.000,3184.3,53.19,26.92
+9305.0,155.083,3188.8,53.15,26.91
+9310.0,155.167,3186.0,53.17,26.91
+9315.0,155.250,3187.7,53.16,26.91
+9320.0,155.333,3186.0,53.17,26.91
+9325.0,155.417,3189.1,53.15,26.92
+9330.0,155.500,3187.1,53.16,26.93
+9335.0,155.583,3187.7,53.16,26.93
+9340.0,155.667,3186.4,53.17,26.92
+9345.0,155.750,3188.1,53.16,26.92
+9350.0,155.833,3187.7,53.16,26.93
+9355.0,155.917,3189.8,53.14,26.93
+9360.0,156.000,3189.1,53.15,26.93
+9365.0,156.083,3188.4,53.15,26.94
+9370.0,156.167,3189.1,53.15,26.94
+9375.0,156.250,3189.4,53.14,26.93
+9380.0,156.333,3190.5,53.14,26.93
+9385.0,156.417,3188.4,53.15,26.94
+9390.0,156.500,3192.5,53.12,26.93
+9395.0,156.583,3192.2,53.12,26.94
+9400.0,156.667,3193.9,53.11,26.93
+9405.0,156.750,3192.5,53.12,26.93
+9410.0,156.833,3193.2,53.11,26.94
+9415.0,156.917,3193.5,53.11,26.94
+9420.0,157.000,3193.2,53.11,26.95
+9425.0,157.083,3193.5,53.11,26.95
+9430.0,157.167,3194.6,53.10,26.96
+9435.0,157.250,3195.9,53.09,26.96
+9440.0,157.333,3196.3,53.09,26.96
+9445.0,157.417,3198.0,53.07,26.95
+9450.0,157.500,3199.0,53.06,26.95
+9455.0,157.583,3196.9,53.08,26.95
+9460.0,157.667,3199.0,53.06,26.95
+9465.0,157.750,3197.6,53.08,26.95
+9470.0,157.833,3196.3,53.09,26.96
+9475.0,157.917,3197.3,53.08,26.96
+9480.0,158.000,3200.0,53.06,26.96
+9485.0,158.083,3200.3,53.05,26.97
+9490.0,158.167,3201.0,53.05,26.96
+9495.0,158.250,3198.3,53.07,26.98
+9500.0,158.333,3199.7,53.06,26.97
+9505.0,158.417,3200.0,53.06,26.97
+9510.0,158.500,3201.0,53.05,26.97
+9515.0,158.583,3199.7,53.06,26.98
+9520.0,158.667,3200.7,53.05,26.98
+9525.0,158.750,3202.0,53.04,26.97
+9530.0,158.833,3200.3,53.05,26.97
+9535.0,158.917,3201.0,53.05,26.98
+9540.0,159.000,3201.4,53.04,26.99
+9545.0,159.083,3201.0,53.05,26.98
+9550.0,159.167,3201.4,53.04,26.99
+9555.0,159.250,3202.4,53.04,26.98
+9560.0,159.333,3202.7,53.03,26.97
+9565.0,159.417,3202.7,53.03,26.99
+9570.0,159.500,3202.7,53.03,26.99
+9575.0,159.583,3203.1,53.03,26.99
+9580.0,159.667,3202.7,53.03,26.99
+9585.0,159.750,3206.5,53.00,26.99
+9590.0,159.833,3207.5,52.99,26.99
+9595.0,159.917,3206.5,53.00,26.98
+9600.0,160.000,3208.5,52.98,26.99
+9605.0,160.083,3208.2,52.99,26.99
+9610.0,160.167,3206.1,53.00,26.99
+9615.0,160.250,3209.9,52.97,26.99
+9620.0,160.333,3207.5,52.99,26.99
+9625.0,160.417,3206.5,53.00,26.99
+9630.0,160.500,3208.5,52.98,26.99
+9635.0,160.583,3207.8,52.99,26.99
+9640.0,160.667,3206.1,53.00,26.99
+9645.0,160.750,3210.9,52.96,26.99
+9650.0,160.833,3210.2,52.97,26.99
+9655.0,160.917,3208.9,52.98,26.97
+9660.0,161.000,3211.3,52.96,26.97
+9665.0,161.083,3213.3,52.94,26.95
+9670.0,161.167,3213.3,52.94,26.96
+9675.0,161.250,3212.6,52.95,26.96
+9680.0,161.333,3214.0,52.94,26.94
+9685.0,161.417,3213.3,52.94,26.94
+9690.0,161.500,3211.9,52.96,26.93
+9695.0,161.583,3211.3,52.96,26.94
+9700.0,161.667,3211.6,52.96,26.93
+9705.0,161.750,3211.9,52.96,26.93
+9710.0,161.833,3213.6,52.94,26.94
+9715.0,161.917,3214.3,52.94,26.94
+9720.0,162.000,3216.7,52.92,26.94
+9725.0,162.083,3214.7,52.93,26.95
+9730.0,162.167,3214.3,52.94,26.94
+9735.0,162.250,3214.0,52.94,26.96
+9740.0,162.333,3216.4,52.92,26.97
+9745.0,162.417,3215.3,52.93,26.96
+9750.0,162.500,3217.4,52.91,26.97
+9755.0,162.583,3217.7,52.91,26.97
+9760.0,162.667,3217.4,52.91,26.97
+9765.0,162.750,3218.1,52.90,26.97
+9770.0,162.833,3218.1,52.90,26.97
+9775.0,162.917,3217.7,52.91,26.96
+9780.0,163.000,3218.8,52.90,26.96
+9785.0,163.083,3219.8,52.89,26.95
+9790.0,163.167,3221.5,52.88,26.95
+9795.0,163.250,3220.8,52.88,26.96
+9800.0,163.333,3220.5,52.88,26.95
+9805.0,163.417,3219.4,52.89,26.97
+9810.0,163.500,3219.8,52.89,26.96
+9815.0,163.583,3220.5,52.88,26.96
+9820.0,163.667,3222.5,52.87,26.98
+9825.0,163.750,3222.2,52.87,26.97
+9830.0,163.833,3223.5,52.86,26.98
+9835.0,163.917,3223.2,52.86,26.98
+9840.0,164.000,3223.5,52.86,26.98
+9845.0,164.083,3223.5,52.86,26.98
+9850.0,164.167,3223.9,52.86,26.97
+9855.0,164.250,3224.6,52.85,26.98
+9860.0,164.333,3223.2,52.86,26.98
+9865.0,164.417,3225.3,52.84,26.97
+9870.0,164.500,3225.6,52.84,26.99
+9875.0,164.583,3223.2,52.86,26.99
+9880.0,164.667,3224.6,52.85,26.99
+9885.0,164.750,3224.6,52.85,26.99
+9890.0,164.833,3225.9,52.84,26.98
+9895.0,164.917,3226.6,52.83,26.99
+9900.0,165.000,3229.7,52.81,26.99
+9905.0,165.083,3230.0,52.80,26.99
+9910.0,165.167,3232.1,52.79,26.99
+9915.0,165.250,3229.7,52.81,26.99
+9920.0,165.333,3231.8,52.79,26.99
+9925.0,165.417,3226.3,52.84,27.00
+9930.0,165.500,3229.7,52.81,27.00
+9935.0,165.583,3233.1,52.78,26.99
+9940.0,165.667,3231.8,52.79,27.00
+9945.0,165.750,3232.8,52.78,27.00
+9950.0,165.833,3233.1,52.78,27.00
+9955.0,165.917,3234.2,52.77,26.99
+9960.0,166.000,3235.5,52.76,27.00
+9965.0,166.083,3234.5,52.77,26.99
+9970.0,166.167,3234.2,52.77,26.99
+9975.0,166.250,3234.5,52.77,26.99
+9980.0,166.333,3233.1,52.78,27.00
+9985.0,166.417,3233.8,52.77,26.99
+9990.0,166.500,3235.2,52.76,27.00
+9995.0,166.583,3234.5,52.77,27.00
+10000.0,166.667,3234.8,52.76,27.00
+10005.0,166.750,3234.8,52.76,26.99
+10010.0,166.833,3235.2,52.76,26.99
+10015.0,166.917,3236.2,52.75,26.99
+10020.0,167.000,3235.2,52.76,26.99
+10025.0,167.083,3238.3,52.74,27.00
+10030.0,167.167,3235.5,52.76,27.00
+10035.0,167.250,3236.2,52.75,27.00
+10040.0,167.333,3237.6,52.74,27.00
+10045.0,167.417,3237.2,52.74,27.01
+10050.0,167.500,3236.2,52.75,27.01
+10055.0,167.583,3237.6,52.74,27.01
+10060.0,167.667,3237.9,52.74,27.01
+10065.0,167.750,3240.3,52.72,27.01
+10070.0,167.833,3240.0,52.72,27.00
+10075.0,167.917,3242.0,52.70,27.01
+10080.0,168.000,3242.0,52.70,27.02
+10085.0,168.083,3241.7,52.71,27.01
+10090.0,168.167,3245.5,52.68,27.02
+10095.0,168.250,3241.3,52.71,27.01
+10100.0,168.333,3243.4,52.69,27.01
+10105.0,168.417,3246.1,52.67,27.01
+10110.0,168.500,3245.8,52.67,27.01
+10115.0,168.583,3244.1,52.69,27.01
+10120.0,168.667,3248.2,52.65,27.03
+10125.0,168.750,3246.8,52.66,27.02
+10130.0,168.833,3248.9,52.65,27.02
+10135.0,168.917,3251.0,52.63,27.02
+10140.0,169.000,3249.2,52.64,27.02
+10145.0,169.083,3250.3,52.64,27.02
+10150.0,169.167,3248.2,52.65,27.02
+10155.0,169.250,3246.1,52.67,27.03
+10160.0,169.333,3246.1,52.67,27.03
+10165.0,169.417,3247.5,52.66,27.03
+10170.0,169.500,3246.5,52.67,27.01
+10175.0,169.583,3248.2,52.65,27.01
+10180.0,169.667,3245.5,52.68,27.02
+10185.0,169.750,3246.8,52.66,27.02
+10190.0,169.833,3247.9,52.66,27.03
+10195.0,169.917,3248.5,52.65,27.02
+10200.0,170.000,3250.3,52.64,27.03
+10205.0,170.083,3249.9,52.64,27.03
+10210.0,170.167,3249.9,52.64,27.03
+10215.0,170.250,3249.9,52.64,27.04
+10220.0,170.333,3249.2,52.64,27.03
+10225.0,170.417,3250.3,52.64,27.03
+10230.0,170.500,3252.0,52.62,27.03
+10235.0,170.583,3251.6,52.62,27.04
+10240.0,170.667,3250.3,52.64,27.03
+10245.0,170.750,3250.6,52.63,27.03
+10250.0,170.833,3256.4,52.59,27.03
+10255.0,170.917,3256.4,52.59,27.02
+10260.0,171.000,3256.4,52.59,27.03
+10265.0,171.083,3256.1,52.59,27.03
+10270.0,171.167,3257.5,52.58,27.03
+10275.0,171.250,3256.8,52.58,27.03
+10280.0,171.333,3256.1,52.59,27.04
+10285.0,171.417,3256.1,52.59,27.03
+10290.0,171.500,3257.1,52.58,27.04
+10295.0,171.583,3254.7,52.60,27.04
+10300.0,171.667,3254.7,52.60,27.04
+10305.0,171.750,3256.4,52.59,27.04
+10310.0,171.833,3256.8,52.58,27.04
+10315.0,171.917,3256.1,52.59,27.04
+10320.0,172.000,3258.2,52.57,27.03
+10325.0,172.083,3257.1,52.58,27.04
+10330.0,172.167,3259.9,52.56,27.04
+10335.0,172.250,3259.9,52.56,27.04
+10340.0,172.333,3259.5,52.56,27.05
+10345.0,172.417,3261.6,52.54,27.04
+10350.0,172.500,3259.9,52.56,27.05
+10355.0,172.583,3259.9,52.56,27.04
+10360.0,172.667,3259.9,52.56,27.05
+10365.0,172.750,3259.5,52.56,27.04
+10370.0,172.833,3260.2,52.55,27.05
+10375.0,172.917,3261.6,52.54,27.04
+10380.0,173.000,3260.9,52.55,27.03
+10385.0,173.083,3262.3,52.54,27.05
+10390.0,173.167,3260.6,52.55,27.05
+10395.0,173.250,3262.3,52.54,27.04
+10400.0,173.333,3261.9,52.54,27.04
+10405.0,173.417,3266.4,52.50,27.04
+10410.0,173.500,3262.6,52.53,27.03
+10415.0,173.583,3265.4,52.51,27.05
+10420.0,173.667,3264.7,52.52,27.04
+10425.0,173.750,3265.7,52.51,27.04
+10430.0,173.833,3263.0,52.53,27.04
+10435.0,173.917,3264.0,52.52,27.04
+10440.0,174.000,3265.7,52.51,27.04
+10445.0,174.083,3266.4,52.50,27.04
+10450.0,174.167,3265.4,52.51,27.04
+10455.0,174.250,3268.8,52.48,27.03
+10460.0,174.333,3269.5,52.48,27.04
+10465.0,174.417,3269.2,52.48,27.04
+10470.0,174.500,3270.5,52.47,27.05
+10475.0,174.583,3270.5,52.47,27.05
+10480.0,174.667,3268.1,52.49,27.06
+10485.0,174.750,3270.5,52.47,27.05
+10490.0,174.833,3269.5,52.48,27.03
+10495.0,174.917,3267.5,52.49,27.04
+10500.0,175.000,3269.9,52.47,27.04
+10505.0,175.083,3268.5,52.49,27.05
+10510.0,175.167,3269.5,52.48,27.04
+10515.0,175.250,3269.5,52.48,27.06
+10520.0,175.333,3268.8,52.48,27.05
+10525.0,175.417,3272.6,52.45,27.06
+10530.0,175.500,3272.3,52.46,27.06
+10535.0,175.583,3272.6,52.45,27.05
+10540.0,175.667,3273.0,52.45,27.05
+10545.0,175.750,3272.6,52.45,27.06
+10550.0,175.833,3275.0,52.43,27.06
+10555.0,175.917,3274.3,52.44,27.06
+10560.0,176.000,3275.7,52.43,27.06
+10565.0,176.083,3275.0,52.43,27.05
+10570.0,176.167,3276.1,52.42,27.05
+10575.0,176.250,3277.1,52.42,27.05
+10580.0,176.333,3276.4,52.42,27.05
+10585.0,176.417,3277.1,52.42,27.05
+10590.0,176.500,3279.2,52.40,27.05
+10595.0,176.583,3277.4,52.41,27.05
+10600.0,176.667,3276.1,52.42,27.04
+10605.0,176.750,3277.4,52.41,27.04
+10610.0,176.833,3279.2,52.40,27.06
+10615.0,176.917,3278.8,52.40,27.06
+10620.0,177.000,3280.2,52.39,27.05
+10625.0,177.083,3278.5,52.40,27.05
+10630.0,177.167,3279.2,52.40,27.06
+10635.0,177.250,3279.9,52.39,27.05
+10640.0,177.333,3283.0,52.37,27.06
+10645.0,177.417,3281.6,52.38,27.06
+10650.0,177.500,3283.6,52.36,27.07
+10655.0,177.583,3281.9,52.38,27.05
+10660.0,177.667,3281.9,52.38,27.08
+10665.0,177.750,3283.6,52.36,27.07
+10670.0,177.833,3283.3,52.36,27.07
+10675.0,177.917,3284.3,52.36,27.07
+10680.0,178.000,3285.4,52.35,27.06
+10685.0,178.083,3283.6,52.36,27.06
+10690.0,178.167,3284.7,52.35,27.06
+10695.0,178.250,3284.3,52.36,27.06
+10700.0,178.333,3284.7,52.35,27.07
+10705.0,178.417,3285.7,52.34,27.07
+10710.0,178.500,3283.6,52.36,27.07
+10715.0,178.583,3285.7,52.34,27.08
+10720.0,178.667,3286.4,52.34,27.08
+10725.0,178.750,3285.0,52.35,27.07
+10730.0,178.833,3287.1,52.33,27.07
+10735.0,178.917,3285.0,52.35,27.07
+10740.0,179.000,3286.1,52.34,27.08
+10745.0,179.083,3285.4,52.35,27.08
+10750.0,179.167,3287.1,52.33,27.07
+10755.0,179.250,3286.4,52.34,27.06
+10760.0,179.333,3286.1,52.34,27.06
+10765.0,179.417,3288.5,52.32,27.06
+10770.0,179.500,3286.7,52.34,27.06
+10775.0,179.583,3287.1,52.33,27.06
+10780.0,179.667,3286.4,52.34,27.07
+10785.0,179.750,3289.9,52.31,27.06
+10790.0,179.833,3289.9,52.31,27.07
+10795.0,179.917,3289.5,52.31,27.07
+10800.0,180.000,3291.9,52.29,27.07
+10805.0,180.083,3290.5,52.31,27.06
+10810.0,180.167,3288.5,52.32,27.07
+10815.0,180.250,3289.2,52.32,27.07
+10820.0,180.333,3291.6,52.30,27.07
+10825.0,180.417,3292.3,52.29,27.04
+10830.0,180.500,3294.3,52.27,27.06
+10835.0,180.583,3295.4,52.27,27.07
+10840.0,180.667,3295.7,52.26,27.07
+10845.0,180.750,3295.4,52.27,27.06
+10850.0,180.833,3297.1,52.25,27.05
+10855.0,180.917,3296.4,52.26,27.06
+10860.0,181.000,3298.5,52.24,27.06
+10865.0,181.083,3298.1,52.24,27.05
+10870.0,181.167,3299.5,52.23,27.05
+10875.0,181.250,3299.5,52.23,27.05
+10880.0,181.333,3299.9,52.23,27.05
+10885.0,181.417,3301.3,52.22,27.06
+10890.0,181.500,3298.5,52.24,27.05
+10895.0,181.583,3301.3,52.22,27.05
+10900.0,181.667,3301.6,52.22,27.07
+10905.0,181.750,3302.3,52.21,27.07
+10910.0,181.833,3302.0,52.21,27.07
+10915.0,181.917,3303.0,52.20,27.08
+10920.0,182.000,3300.9,52.22,27.07
+10925.0,182.083,3302.3,52.21,27.08
+10930.0,182.167,3302.0,52.21,27.07
+10935.0,182.250,3302.6,52.21,27.07
+10940.0,182.333,3302.6,52.21,27.07
+10945.0,182.417,3302.6,52.21,27.07
+10950.0,182.500,3302.0,52.21,27.08
+10955.0,182.583,3303.3,52.20,27.07
+10960.0,182.667,3304.0,52.20,27.06
+10965.0,182.750,3303.3,52.20,27.07
+10970.0,182.833,3303.7,52.20,27.07
+10975.0,182.917,3304.7,52.19,27.08
+10980.0,183.000,3305.4,52.18,27.07
+10985.0,183.083,3306.1,52.18,27.08
+10990.0,183.167,3306.8,52.17,27.08
+10995.0,183.250,3305.4,52.18,27.08
+11000.0,183.333,3305.4,52.18,27.09
+11005.0,183.417,3305.4,52.18,27.08
+11010.0,183.500,3306.1,52.18,27.08
+11015.0,183.583,3307.1,52.17,27.08
+11020.0,183.667,3306.1,52.18,27.04
+11025.0,183.750,3307.5,52.17,27.05
+11030.0,183.833,3307.1,52.17,27.04
+11035.0,183.917,3307.8,52.17,27.04
+11040.0,184.000,3307.8,52.17,27.05
+11045.0,184.083,3309.2,52.15,27.04
+11050.0,184.167,3309.2,52.15,27.06
+11055.0,184.250,3312.7,52.13,27.05
+11060.0,184.333,3312.7,52.13,27.05
+11065.0,184.417,3309.9,52.15,27.06
+11070.0,184.500,3312.3,52.13,27.04
+11075.0,184.583,3312.0,52.13,27.06
+11080.0,184.667,3309.9,52.15,27.08
+11085.0,184.750,3312.7,52.13,27.06
+11090.0,184.833,3312.0,52.13,27.08
+11095.0,184.917,3311.6,52.13,27.07
+11100.0,185.000,3312.0,52.13,27.07
+11105.0,185.083,3314.1,52.11,27.08
+11110.0,185.167,3314.8,52.11,27.07
+11115.0,185.250,3312.3,52.13,27.08
+11120.0,185.333,3316.2,52.10,27.08
+11125.0,185.417,3317.9,52.08,27.08
+11130.0,185.500,3316.2,52.10,27.08
+11135.0,185.583,3315.8,52.10,27.08
+11140.0,185.667,3317.2,52.09,27.09
+11145.0,185.750,3313.4,52.12,27.08
+11150.0,185.833,3315.1,52.11,27.08
+11155.0,185.917,3317.9,52.08,27.08
+11160.0,186.000,3316.8,52.09,27.09
+11165.0,186.083,3317.9,52.08,27.09
+11170.0,186.167,3315.1,52.11,27.09
+11175.0,186.250,3320.0,52.07,27.09
+11180.0,186.333,3320.0,52.07,27.08
+11185.0,186.417,3320.3,52.06,27.08
+11190.0,186.500,3321.4,52.06,27.08
+11195.0,186.583,3323.4,52.04,27.07
+11200.0,186.667,3323.4,52.04,27.08
+11205.0,186.750,3321.4,52.06,27.08
+11210.0,186.833,3322.7,52.04,27.08
+11215.0,186.917,3321.7,52.05,27.07
+11220.0,187.000,3321.7,52.05,27.07
+11225.0,187.083,3321.4,52.06,27.08
+11230.0,187.167,3322.7,52.04,27.07
+11235.0,187.250,3322.4,52.05,27.08
+11240.0,187.333,3322.4,52.05,27.09
+11245.0,187.417,3323.8,52.04,27.09
+11250.0,187.500,3324.5,52.03,27.08
+11255.0,187.583,3323.4,52.04,27.08
+11260.0,187.667,3324.8,52.03,27.08
+11265.0,187.750,3324.1,52.03,27.08
+11270.0,187.833,3325.9,52.02,27.09
+11275.0,187.917,3327.6,52.01,27.09
+11280.0,188.000,3328.3,52.00,27.08
+11285.0,188.083,3324.5,52.03,27.09
+11290.0,188.167,3329.0,51.99,27.08
+11295.0,188.250,3328.6,52.00,27.08
+11300.0,188.333,3327.3,52.01,27.09
+11305.0,188.417,3330.7,51.98,27.09
+11310.0,188.500,3330.0,51.99,27.08
+11315.0,188.583,3328.3,52.00,27.08
+11320.0,188.667,3329.0,51.99,27.09
+11325.0,188.750,3325.5,52.02,27.09
+11330.0,188.833,3327.9,52.00,27.09
+11335.0,188.917,3327.6,52.01,27.09
+11340.0,189.000,3328.3,52.00,27.09
+11345.0,189.083,3328.6,52.00,27.09
+11350.0,189.167,3328.6,52.00,27.08
+11355.0,189.250,3329.0,51.99,27.09
+11360.0,189.333,3329.7,51.99,27.08
+11365.0,189.417,3329.7,51.99,27.08
+11370.0,189.500,3331.4,51.97,27.08
+11375.0,189.583,3329.3,51.99,27.09
+11380.0,189.667,3332.5,51.97,27.09
+11385.0,189.750,3333.5,51.96,27.08
+11390.0,189.833,3334.9,51.95,27.09
+11395.0,189.917,3332.8,51.96,27.10
+11400.0,190.000,3333.2,51.96,27.10
+11405.0,190.083,3334.2,51.95,27.11
+11410.0,190.167,3332.8,51.96,27.11
+11415.0,190.250,3334.6,51.95,27.10
+11420.0,190.333,3335.2,51.94,27.11
+11425.0,190.417,3332.8,51.96,27.11
+11430.0,190.500,3334.6,51.95,27.10
+11435.0,190.583,3334.9,51.95,27.10
+11440.0,190.667,3334.6,51.95,27.10
+11445.0,190.750,3337.0,51.93,27.10
+11450.0,190.833,3335.2,51.94,27.11
+11455.0,190.917,3337.0,51.93,27.11
+11460.0,191.000,3337.3,51.93,27.11
+11465.0,191.083,3335.9,51.94,27.11
+11470.0,191.167,3338.4,51.92,27.12
+11475.0,191.250,3338.0,51.92,27.11
+11480.0,191.333,3337.7,51.92,27.11
+11485.0,191.417,3336.6,51.93,27.11
+11490.0,191.500,3339.8,51.91,27.11
+11495.0,191.583,3339.1,51.91,27.11
+11500.0,191.667,3339.4,51.91,27.13
+11505.0,191.750,3338.0,51.92,27.11
+11510.0,191.833,3338.4,51.92,27.11
+11515.0,191.917,3339.4,51.91,27.12
+11520.0,192.000,3338.4,51.92,27.11
+11525.0,192.083,3340.8,51.90,27.12
+11530.0,192.167,3341.9,51.89,27.13
+11535.0,192.250,3341.5,51.89,27.12
+11540.0,192.333,3341.9,51.89,27.13
+11545.0,192.417,3342.2,51.89,27.11
+11550.0,192.500,3342.9,51.88,27.13
+11555.0,192.583,3342.9,51.88,27.12
+11560.0,192.667,3343.9,51.87,27.12
+11565.0,192.750,3346.7,51.85,27.13
+11570.0,192.833,3344.6,51.87,27.13
+11575.0,192.917,3346.7,51.85,27.13
+11580.0,193.000,3345.3,51.86,27.12
+11585.0,193.083,3345.3,51.86,27.12
+11590.0,193.167,3345.7,51.86,27.13
+11595.0,193.250,3347.4,51.85,27.13
+11600.0,193.333,3347.8,51.84,27.13
+11605.0,193.417,3347.8,51.84,27.13
+11610.0,193.500,3347.8,51.84,27.12
+11615.0,193.583,3349.2,51.83,27.12
+11620.0,193.667,3350.2,51.82,27.13
+11625.0,193.750,3346.7,51.85,27.12
+11630.0,193.833,3347.4,51.85,27.10
+11635.0,193.917,3349.2,51.83,27.14
+11640.0,194.000,3347.8,51.84,27.12
+11645.0,194.083,3349.2,51.83,27.12
+11650.0,194.167,3352.0,51.81,27.13
+11655.0,194.250,3350.6,51.82,27.13
+11660.0,194.333,3349.5,51.83,27.12
+11665.0,194.417,3352.0,51.81,27.12
+11670.0,194.500,3349.5,51.83,27.13
+11675.0,194.583,3351.3,51.82,27.13
+11680.0,194.667,3351.3,51.82,27.13
+11685.0,194.750,3352.3,51.81,27.13
+11690.0,194.833,3352.0,51.81,27.14
+11695.0,194.917,3352.3,51.81,27.13
+11700.0,195.000,3353.0,51.80,27.14
+11705.0,195.083,3353.7,51.80,27.12
+11710.0,195.167,3354.0,51.79,27.13
+11715.0,195.250,3354.7,51.79,27.13
+11720.0,195.333,3353.7,51.80,27.12
+11725.0,195.417,3354.7,51.79,27.13
+11730.0,195.500,3355.1,51.79,27.13
+11735.0,195.583,3355.8,51.78,27.13
+11740.0,195.667,3358.6,51.76,27.14
+11745.0,195.750,3354.4,51.79,27.14
+11750.0,195.833,3358.9,51.75,27.14
+11755.0,195.917,3355.4,51.78,27.14
+11760.0,196.000,3356.1,51.78,27.14
+11765.0,196.083,3356.1,51.78,27.13
+11770.0,196.167,3357.2,51.77,27.14
+11775.0,196.250,3356.5,51.77,27.14
+11780.0,196.333,3357.5,51.77,27.13
+11785.0,196.417,3360.3,51.74,27.14
+11790.0,196.500,3357.9,51.76,27.13
+11795.0,196.583,3360.7,51.74,27.14
+11800.0,196.667,3359.3,51.75,27.12
+11805.0,196.750,3359.6,51.75,27.14
+11810.0,196.833,3358.9,51.75,27.15
+11815.0,196.917,3364.5,51.71,27.13
+11820.0,197.000,3363.1,51.72,27.14
+11825.0,197.083,3362.1,51.73,27.13
+11830.0,197.167,3363.1,51.72,27.12
+11835.0,197.250,3362.1,51.73,27.08
+11840.0,197.333,3362.4,51.73,27.08
+11845.0,197.417,3362.1,51.73,27.08
+11850.0,197.500,3364.5,51.71,27.08
+11855.0,197.583,3365.9,51.70,27.08
+11860.0,197.667,3364.5,51.71,27.08
+11865.0,197.750,3364.2,51.71,27.09
+11870.0,197.833,3365.9,51.70,27.09
+11875.0,197.917,3367.7,51.69,27.10
+11880.0,198.000,3368.7,51.68,27.10
+11885.0,198.083,3370.8,51.66,27.10
+11890.0,198.167,3371.5,51.66,27.11
+11895.0,198.250,3371.2,51.66,27.12
+11900.0,198.333,3372.2,51.65,27.11
+11905.0,198.417,3371.8,51.65,27.11
+11910.0,198.500,3370.8,51.66,27.12
+11915.0,198.583,3372.5,51.65,27.12
+11920.0,198.667,3372.2,51.65,27.11
+11925.0,198.750,3371.5,51.66,27.12
+11930.0,198.833,3372.5,51.65,27.12
+11935.0,198.917,3372.5,51.65,27.12
+11940.0,199.000,3372.2,51.65,27.12
+11945.0,199.083,3371.8,51.65,27.12
+11950.0,199.167,3373.2,51.64,27.12
+11955.0,199.250,3373.6,51.64,27.13
+11960.0,199.333,3373.2,51.64,27.12
+11965.0,199.417,3374.3,51.63,27.12
+11970.0,199.500,3375.3,51.62,27.13
+11975.0,199.583,3375.7,51.62,27.13
+11980.0,199.667,3375.0,51.63,27.12
+11985.0,199.750,3375.3,51.62,27.13
+11990.0,199.833,3375.7,51.62,27.12
+11995.0,199.917,3376.0,51.62,27.12
+12000.0,200.000,3376.0,51.62,27.13
+12005.0,200.083,3377.1,51.61,27.13
+12010.0,200.167,3376.7,51.61,27.13
+12015.0,200.250,3378.1,51.60,27.13
+12020.0,200.333,3378.5,51.60,27.13
+12025.0,200.417,3379.5,51.59,27.14
+12030.0,200.500,3377.8,51.61,27.13
+12035.0,200.583,3380.9,51.58,27.12
+12040.0,200.667,3379.5,51.59,27.12
+12045.0,200.750,3380.9,51.58,27.12
+12050.0,200.833,3381.3,51.58,27.13
+12055.0,200.917,3383.4,51.56,27.13
+12060.0,201.000,3381.6,51.57,27.13
+12065.0,201.083,3382.7,51.57,27.13
+12070.0,201.167,3382.0,51.57,27.12
+12075.0,201.250,3382.7,51.57,27.12
+12080.0,201.333,3383.0,51.56,27.11
+12085.0,201.417,3383.7,51.56,27.13
+12090.0,201.500,3383.7,51.56,27.12
+12095.0,201.583,3383.4,51.56,27.13
+12100.0,201.667,3385.8,51.54,27.13
+12105.0,201.750,3385.1,51.55,27.12
+12110.0,201.833,3389.0,51.52,27.12
+12115.0,201.917,3388.7,51.52,27.13
+12120.0,202.000,3386.5,51.54,27.12
+12125.0,202.083,3385.8,51.54,27.13
+12130.0,202.167,3385.5,51.54,27.12
+12135.0,202.250,3385.8,51.54,27.14
+12140.0,202.333,3383.7,51.56,27.12
+12145.0,202.417,3385.5,51.54,27.13
+12150.0,202.500,3385.1,51.55,27.14
+12155.0,202.583,3386.5,51.54,27.13
+12160.0,202.667,3388.7,51.52,27.13
+12165.0,202.750,3385.8,51.54,27.12
+12170.0,202.833,3386.9,51.53,27.14
+12175.0,202.917,3389.7,51.51,27.14
+12180.0,203.000,3389.4,51.51,27.12
+12185.0,203.083,3388.3,51.52,27.14
+12190.0,203.167,3390.1,51.51,27.15
+12195.0,203.250,3390.1,51.51,27.14
+12200.0,203.333,3390.8,51.50,27.14
+12205.0,203.417,3392.5,51.49,27.14
+12210.0,203.500,3390.8,51.50,27.14
+12215.0,203.583,3393.9,51.48,27.14
+12220.0,203.667,3392.9,51.49,27.14
+12225.0,203.750,3395.0,51.47,27.14
+12230.0,203.833,3393.2,51.48,27.14
+12235.0,203.917,3392.9,51.49,27.14
+12240.0,204.000,3391.8,51.49,27.14
+12245.0,204.083,3393.2,51.48,27.13
+12250.0,204.167,3391.5,51.50,27.13
+12255.0,204.250,3392.9,51.49,27.14
+12260.0,204.333,3395.3,51.47,27.14
+12265.0,204.417,3395.7,51.46,27.14
+12270.0,204.500,3395.0,51.47,27.13
+12275.0,204.583,3394.6,51.47,27.13
+12280.0,204.667,3394.6,51.47,27.14
+12285.0,204.750,3396.7,51.46,27.14
+12290.0,204.833,3398.1,51.45,27.14
+12295.0,204.917,3396.7,51.46,27.14
+12300.0,205.000,3397.1,51.45,27.14
+12305.0,205.083,3397.4,51.45,27.14
+12310.0,205.167,3397.1,51.45,27.14
+12315.0,205.250,3397.4,51.45,27.15
+12320.0,205.333,3397.4,51.45,27.14
+12325.0,205.417,3399.2,51.44,27.14
+12330.0,205.500,3397.4,51.45,27.14
+12335.0,205.583,3397.4,51.45,27.14
+12340.0,205.667,3398.5,51.44,27.15
+12345.0,205.750,3400.2,51.43,27.15
+12350.0,205.833,3399.9,51.43,27.15
+12355.0,205.917,3398.8,51.44,27.15
+12360.0,206.000,3399.5,51.43,27.13
+12365.0,206.083,3399.9,51.43,27.13
+12370.0,206.167,3401.3,51.42,27.12
+12375.0,206.250,3402.7,51.41,27.13
+12380.0,206.333,3402.3,51.41,27.14
+12385.0,206.417,3403.7,51.40,27.12
+12390.0,206.500,3405.5,51.39,27.13
+12395.0,206.583,3407.3,51.37,27.12
+12400.0,206.667,3404.8,51.39,27.13
+12405.0,206.750,3404.8,51.39,27.13
+12410.0,206.833,3404.8,51.39,27.12
+12415.0,206.917,3405.1,51.39,27.12
+12420.0,207.000,3404.8,51.39,27.13
+12425.0,207.083,3404.4,51.40,27.13
+12430.0,207.167,3405.1,51.39,27.13
+12435.0,207.250,3404.1,51.40,27.13
+12440.0,207.333,3405.1,51.39,27.13
+12445.0,207.417,3405.8,51.38,27.12
+12450.0,207.500,3405.8,51.38,27.12
+12455.0,207.583,3404.8,51.39,27.13
+12460.0,207.667,3406.5,51.38,27.12
+12465.0,207.750,3405.5,51.39,27.14
+12470.0,207.833,3407.3,51.37,27.15
+12475.0,207.917,3406.5,51.38,27.13
+12480.0,208.000,3408.3,51.37,27.13
+12485.0,208.083,3406.5,51.38,27.14
+12490.0,208.167,3408.7,51.36,27.13
+12495.0,208.250,3411.8,51.34,27.14
+12500.0,208.333,3408.7,51.36,27.13
+12505.0,208.417,3409.7,51.35,27.13
+12510.0,208.500,3410.4,51.35,27.13
+12515.0,208.583,3410.8,51.35,27.13
+12520.0,208.667,3410.4,51.35,27.12
+12525.0,208.750,3411.8,51.34,27.12
+12530.0,208.833,3411.1,51.34,27.14
+12535.0,208.917,3412.9,51.33,27.13
+12540.0,209.000,3415.0,51.31,27.12
+12545.0,209.083,3411.8,51.34,27.14
+12550.0,209.167,3414.6,51.32,27.13
+12555.0,209.250,3413.6,51.32,27.14
+12560.0,209.333,3415.0,51.31,27.13
+12565.0,209.417,3413.6,51.32,27.14
+12570.0,209.500,3416.7,51.30,27.15
+12575.0,209.583,3417.1,51.30,27.15
+12580.0,209.667,3417.1,51.30,27.15
+12585.0,209.750,3417.4,51.29,27.15
+12590.0,209.833,3417.8,51.29,27.15
+12595.0,209.917,3417.8,51.29,27.14
+12600.0,210.000,3418.5,51.29,27.14
+12605.0,210.083,3416.4,51.30,27.14
+12610.0,210.167,3417.4,51.29,27.13
+12615.0,210.250,3418.5,51.29,27.14
+12620.0,210.333,3419.2,51.28,27.14
+12625.0,210.417,3417.1,51.30,27.14
+12630.0,210.500,3417.4,51.29,27.14
+12635.0,210.583,3418.9,51.28,27.14
+12640.0,210.667,3419.6,51.28,27.14
+12645.0,210.750,3418.9,51.28,27.15
+12650.0,210.833,3422.7,51.25,27.14
+12655.0,210.917,3420.6,51.27,27.14
+12660.0,211.000,3423.4,51.25,27.15
+12665.0,211.083,3422.7,51.25,27.15
+12670.0,211.167,3424.1,51.24,27.15
+12675.0,211.250,3424.5,51.24,27.15
+12680.0,211.333,3427.0,51.22,27.15
+12685.0,211.417,3428.7,51.21,27.16
+12690.0,211.500,3427.0,51.22,27.16
+12695.0,211.583,3427.3,51.22,27.16
+12700.0,211.667,3425.2,51.23,27.16
+12705.0,211.750,3424.1,51.24,27.17
+12710.0,211.833,3424.8,51.24,27.16
+12715.0,211.917,3425.2,51.23,27.16
+12720.0,212.000,3425.5,51.23,27.15
+12725.0,212.083,3424.8,51.24,27.15
+12730.0,212.167,3426.6,51.22,27.15
+12735.0,212.250,3425.9,51.23,27.16
+12740.0,212.333,3426.3,51.23,27.16
+12745.0,212.417,3429.8,51.20,27.17
+12750.0,212.500,3428.4,51.21,27.16
+12755.0,212.583,3426.3,51.23,27.17
+12760.0,212.667,3427.3,51.22,27.16
+12765.0,212.750,3428.4,51.21,27.16
+12770.0,212.833,3430.5,51.19,27.16
+12775.0,212.917,3427.7,51.21,27.17
+12780.0,213.000,3429.4,51.20,27.17
+12785.0,213.083,3431.2,51.19,27.17
+12790.0,213.167,3430.1,51.20,27.16
+12795.0,213.250,3430.1,51.20,27.17
+12800.0,213.333,3429.4,51.20,27.17
+12805.0,213.417,3431.5,51.18,27.17
+12810.0,213.500,3431.9,51.18,27.17
+12815.0,213.583,3431.9,51.18,27.17
+12820.0,213.667,3432.2,51.18,27.17
+12825.0,213.750,3434.0,51.17,27.17
+12830.0,213.833,3431.2,51.19,27.17
+12835.0,213.917,3432.2,51.18,27.17
+12840.0,214.000,3434.7,51.16,27.17
+12845.0,214.083,3434.7,51.16,27.17
+12850.0,214.167,3442.8,51.10,27.17
+12855.0,214.250,3441.4,51.11,27.17
+12860.0,214.333,3441.8,51.11,27.17
+12865.0,214.417,3439.7,51.12,27.17
+12870.0,214.500,3438.2,51.13,27.17
+12875.0,214.583,3439.0,51.13,27.17
+12880.0,214.667,3436.1,51.15,27.18
+12885.0,214.750,3440.7,51.11,27.18
+12890.0,214.833,3439.3,51.12,27.18
+12895.0,214.917,3439.0,51.13,27.18
+12900.0,215.000,3440.0,51.12,27.17
+12905.0,215.083,3441.1,51.11,27.18
+12910.0,215.167,3440.7,51.11,27.18
+12915.0,215.250,3437.2,51.14,27.17
+12920.0,215.333,3440.4,51.12,27.18
+12925.0,215.417,3441.4,51.11,27.18
+12930.0,215.500,3441.4,51.11,27.18
+12935.0,215.583,3442.1,51.10,27.18
+12940.0,215.667,3442.1,51.10,27.17
+12945.0,215.750,3440.0,51.12,27.18
+12950.0,215.833,3442.5,51.10,27.17
+12955.0,215.917,3442.5,51.10,27.18
+12960.0,216.000,3443.2,51.09,27.17
+12965.0,216.083,3442.8,51.10,27.18
+12970.0,216.167,3444.3,51.09,27.17
+12975.0,216.250,3443.2,51.09,27.18
+12980.0,216.333,3445.0,51.08,27.18
+12985.0,216.417,3446.0,51.07,27.18
+12990.0,216.500,3444.6,51.08,27.18
+12995.0,216.583,3446.0,51.07,27.18
+13000.0,216.667,3447.4,51.06,27.18
+13005.0,216.750,3447.1,51.06,27.18
+13010.0,216.833,3447.8,51.06,27.19
+13015.0,216.917,3448.5,51.05,27.19
+13020.0,217.000,3448.5,51.05,27.18
+13025.0,217.083,3446.4,51.07,27.19
+13030.0,217.167,3448.8,51.05,27.18
+13035.0,217.250,3446.7,51.07,27.19
+13040.0,217.333,3446.4,51.07,27.19
+13045.0,217.417,3451.3,51.03,27.19
+13050.0,217.500,3448.1,51.06,27.19
+13055.0,217.583,3453.4,51.02,27.19
+13060.0,217.667,3452.4,51.02,27.19
+13065.0,217.750,3452.7,51.02,27.19
+13070.0,217.833,3449.9,51.04,27.18
+13075.0,217.917,3453.1,51.02,27.19
+13080.0,218.000,3453.8,51.01,27.20
+13085.0,218.083,3453.8,51.01,27.19
+13090.0,218.167,3451.0,51.03,27.20
+13095.0,218.250,3455.2,51.00,27.20
+13100.0,218.333,3455.2,51.00,27.18
+13105.0,218.417,3453.4,51.02,27.20
+13110.0,218.500,3455.6,51.00,27.20
+13115.0,218.583,3454.5,51.01,27.19
+13120.0,218.667,3452.4,51.02,27.19
+13125.0,218.750,3454.2,51.01,27.18
+13130.0,218.833,3454.5,51.01,27.18
+13135.0,218.917,3456.6,50.99,27.18
+13140.0,219.000,3454.9,51.00,27.18
+13145.0,219.083,3456.3,50.99,27.17
+13150.0,219.167,3457.3,50.99,27.18
+13155.0,219.250,3459.1,50.97,27.19
+13160.0,219.333,3459.8,50.97,27.18
+13165.0,219.417,3457.7,50.98,27.19
+13170.0,219.500,3458.0,50.98,27.18
+13175.0,219.583,3456.3,50.99,27.19
+13180.0,219.667,3455.2,51.00,27.18
+13185.0,219.750,3457.3,50.99,27.18
+13190.0,219.833,3456.6,50.99,27.18
+13195.0,219.917,3456.6,50.99,27.18
+13200.0,220.000,3458.0,50.98,27.17
+13205.0,220.083,3458.8,50.97,27.17
+13210.0,220.167,3459.1,50.97,27.18
+13215.0,220.250,3457.3,50.99,27.18
+13220.0,220.333,3459.1,50.97,27.17
+13225.0,220.417,3460.5,50.96,27.18
+13230.0,220.500,3459.5,50.97,27.18
+13235.0,220.583,3461.2,50.96,27.18
+13240.0,220.667,3461.2,50.96,27.18
+13245.0,220.750,3462.7,50.94,27.17
+13250.0,220.833,3462.7,50.94,27.17
+13255.0,220.917,3462.7,50.94,27.17
+13260.0,221.000,3463.7,50.94,27.17
+13265.0,221.083,3465.1,50.93,27.18
+13270.0,221.167,3463.7,50.94,27.17
+13275.0,221.250,3465.5,50.92,27.18
+13280.0,221.333,3467.3,50.91,27.18
+13285.0,221.417,3465.5,50.92,27.18
+13290.0,221.500,3467.6,50.91,27.18
+13295.0,221.583,3463.0,50.94,27.18
+13300.0,221.667,3468.3,50.90,27.18
+13305.0,221.750,3467.6,50.91,27.18
+13310.0,221.833,3469.0,50.90,27.19
+13315.0,221.917,3466.9,50.91,27.18
+13320.0,222.000,3466.6,50.91,27.18
+13325.0,222.083,3467.6,50.91,27.18
+13330.0,222.167,3469.4,50.89,27.17
+13335.0,222.250,3467.3,50.91,27.17
+13340.0,222.333,3468.7,50.90,27.18
+13345.0,222.417,3467.6,50.91,27.18
+13350.0,222.500,3470.8,50.88,27.18
+13355.0,222.583,3470.8,50.88,27.17
+13360.0,222.667,3472.2,50.87,27.18
+13365.0,222.750,3469.4,50.89,27.19
+13370.0,222.833,3471.2,50.88,27.18
+13375.0,222.917,3470.5,50.88,27.18
+13380.0,223.000,3472.9,50.87,27.18
+13385.0,223.083,3472.9,50.87,27.18
+13390.0,223.167,3472.2,50.87,27.18
+13395.0,223.250,3474.0,50.86,27.18
+13400.0,223.333,3474.4,50.85,27.18
+13405.0,223.417,3473.6,50.86,27.18
+13410.0,223.500,3474.4,50.85,27.19
+13415.0,223.583,3475.8,50.84,27.19
+13420.0,223.667,3476.5,50.84,27.19
+13425.0,223.750,3474.4,50.85,27.20
+13430.0,223.833,3476.1,50.84,27.19
+13435.0,223.917,3476.5,50.84,27.19
+13440.0,224.000,3472.9,50.87,27.20
+13445.0,224.083,3476.5,50.84,27.20
+13450.0,224.167,3473.6,50.86,27.20
+13455.0,224.250,3479.0,50.82,27.21
+13460.0,224.333,3476.5,50.84,27.20
+13465.0,224.417,3479.0,50.82,27.21
+13470.0,224.500,3478.3,50.82,27.19
+13475.0,224.583,3481.1,50.80,27.19
+13480.0,224.667,3481.8,50.80,27.19
+13485.0,224.750,3477.6,50.83,27.19
+13490.0,224.833,3476.8,50.84,27.19
+13495.0,224.917,3478.6,50.82,27.20
+13500.0,225.000,3481.5,50.80,27.20
+13505.0,225.083,3481.1,50.80,27.21
+13510.0,225.167,3480.4,50.81,27.21
+13515.0,225.250,3479.7,50.81,27.20
+13520.0,225.333,3477.9,50.83,27.19
+13525.0,225.417,3479.7,50.81,27.19
+13530.0,225.500,3480.7,50.81,27.19
+13535.0,225.583,3480.0,50.81,27.18
+13540.0,225.667,3479.3,50.82,27.19
+13545.0,225.750,3481.8,50.80,27.19
+13550.0,225.833,3481.5,50.80,27.19
+13555.0,225.917,3483.6,50.78,27.21
+13560.0,226.000,3480.7,50.81,27.20
+13565.0,226.083,3485.7,50.77,27.20
+13570.0,226.167,3482.9,50.79,27.20
+13575.0,226.250,3484.7,50.78,27.19
+13580.0,226.333,3486.1,50.76,27.20
+13585.0,226.417,3486.4,50.76,27.20
+13590.0,226.500,3486.4,50.76,27.19
+13595.0,226.583,3486.8,50.76,27.21
+13600.0,226.667,3486.1,50.76,27.20
+13605.0,226.750,3486.8,50.76,27.20
+13610.0,226.833,3486.1,50.76,27.21
+13615.0,226.917,3486.8,50.76,27.20
+13620.0,227.000,3487.1,50.76,27.20
+13625.0,227.083,3488.6,50.75,27.20
+13630.0,227.167,3487.5,50.75,27.21
+13635.0,227.250,3491.8,50.72,27.21
+13640.0,227.333,3487.9,50.75,27.23
+13645.0,227.417,3487.9,50.75,27.21
+13650.0,227.500,3492.1,50.72,27.21
+13655.0,227.583,3489.6,50.74,27.21
+13660.0,227.667,3492.1,50.72,27.20
+13665.0,227.750,3492.1,50.72,27.22
+13670.0,227.833,3491.8,50.72,27.21
+13675.0,227.917,3492.8,50.71,27.21
+13680.0,228.000,3492.5,50.72,27.20
+13685.0,228.083,3493.5,50.71,27.21
+13690.0,228.167,3492.5,50.72,27.21
+13695.0,228.250,3493.5,50.71,27.20
+13700.0,228.333,3494.3,50.70,27.23
+13705.0,228.417,3494.3,50.70,27.21
+13710.0,228.500,3494.6,50.70,27.22
+13715.0,228.583,3494.6,50.70,27.21
+13720.0,228.667,3492.5,50.72,27.21
+13725.0,228.750,3494.3,50.70,27.21
+13730.0,228.833,3495.0,50.70,27.23
+13735.0,228.917,3496.8,50.68,27.21
+13740.0,229.000,3495.3,50.69,27.22
+13745.0,229.083,3496.0,50.69,27.23
+13750.0,229.167,3498.2,50.67,27.21
+13755.0,229.250,3498.2,50.67,27.23
+13760.0,229.333,3499.2,50.66,27.22
+13765.0,229.417,3497.1,50.68,27.21
+13770.0,229.500,3500.0,50.66,27.21
+13775.0,229.583,3498.5,50.67,27.22
+13780.0,229.667,3497.5,50.68,27.21
+13785.0,229.750,3498.5,50.67,27.20
+13790.0,229.833,3500.7,50.65,27.21
+13795.0,229.917,3498.5,50.67,27.21
+13800.0,230.000,3499.2,50.66,27.21
+13805.0,230.083,3500.7,50.65,27.21
+13810.0,230.167,3500.3,50.66,27.22
+13815.0,230.250,3500.3,50.66,27.21
+13820.0,230.333,3501.0,50.65,27.21
+13825.0,230.417,3501.7,50.65,27.22
+13830.0,230.500,3499.2,50.66,27.22
+13835.0,230.583,3500.3,50.66,27.21
+13840.0,230.667,3500.3,50.66,27.21
+13845.0,230.750,3503.9,50.63,27.22
+13850.0,230.833,3501.4,50.65,27.22
+13855.0,230.917,3503.2,50.64,27.22
+13860.0,231.000,3506.4,50.61,27.21
+13865.0,231.083,3505.0,50.62,27.22
+13870.0,231.167,3503.9,50.63,27.21
+13875.0,231.250,3505.3,50.62,27.22
+13880.0,231.333,3505.3,50.62,27.23
+13885.0,231.417,3508.5,50.59,27.23
+13890.0,231.500,3505.0,50.62,27.22
+13895.0,231.583,3506.4,50.61,27.22
+13900.0,231.667,3508.9,50.59,27.23
+13905.0,231.750,3510.3,50.58,27.21
+13910.0,231.833,3508.5,50.59,27.22
+13915.0,231.917,3510.3,50.58,27.21
+13920.0,232.000,3508.2,50.60,27.23
+13925.0,232.083,3510.3,50.58,27.21
+13930.0,232.167,3511.0,50.58,27.22
+13935.0,232.250,3511.0,50.58,27.22
+13940.0,232.333,3511.7,50.57,27.22
+13945.0,232.417,3512.1,50.57,27.23
+13950.0,232.500,3511.0,50.58,27.23
+13955.0,232.583,3512.1,50.57,27.22
+13960.0,232.667,3511.7,50.57,27.22
+13965.0,232.750,3512.4,50.57,27.22
+13970.0,232.833,3513.9,50.55,27.23
+13975.0,232.917,3511.4,50.57,27.23
+13980.0,233.000,3512.8,50.56,27.23
+13985.0,233.083,3513.9,50.55,27.23
+13990.0,233.167,3515.3,50.54,27.21
+13995.0,233.250,3514.2,50.55,27.23
+14000.0,233.333,3515.3,50.54,27.23
+14005.0,233.417,3514.2,50.55,27.23
+14010.0,233.500,3513.5,50.56,27.24
+14015.0,233.583,3515.7,50.54,27.23
+14020.0,233.667,3514.6,50.55,27.23
+14025.0,233.750,3516.7,50.53,27.24
+14030.0,233.833,3516.0,50.54,27.22
+14035.0,233.917,3516.0,50.54,27.24
+14040.0,234.000,3518.5,50.52,27.22
+14045.0,234.083,3519.2,50.51,27.22
+14050.0,234.167,3516.0,50.54,27.21
+14055.0,234.250,3517.8,50.52,27.21
+14060.0,234.333,3519.9,50.51,27.21
+14065.0,234.417,3519.2,50.51,27.22
+14070.0,234.500,3521.0,50.50,27.22
+14075.0,234.583,3521.7,50.49,27.23
+14080.0,234.667,3521.0,50.50,27.23
+14085.0,234.750,3519.9,50.51,27.23
+14090.0,234.833,3522.1,50.49,27.24
+14095.0,234.917,3521.4,50.50,27.22
+14100.0,235.000,3523.2,50.48,27.23
+14105.0,235.083,3523.2,50.48,27.23
+14110.0,235.167,3522.8,50.49,27.20
+14115.0,235.250,3522.1,50.49,27.23
+14120.0,235.333,3523.5,50.48,27.23
+14125.0,235.417,3524.6,50.47,27.23
+14130.0,235.500,3524.9,50.47,27.21
+14135.0,235.583,3524.2,50.48,27.23
+14140.0,235.667,3524.2,50.48,27.23
+14145.0,235.750,3524.2,50.48,27.21
+14150.0,235.833,3524.2,50.48,27.21
+14155.0,235.917,3526.7,50.46,27.20
+14160.0,236.000,3526.0,50.46,27.21
+14165.0,236.083,3527.1,50.45,27.22
+14170.0,236.167,3525.3,50.47,27.21
+14175.0,236.250,3528.2,50.45,27.22
+14180.0,236.333,3525.7,50.47,27.22
+14185.0,236.417,3527.5,50.45,27.23
+14190.0,236.500,3528.5,50.44,27.22
+14195.0,236.583,3528.2,50.45,27.22
+14200.0,236.667,3529.2,50.44,27.22
+14205.0,236.750,3531.4,50.42,27.24
+14210.0,236.833,3529.6,50.44,27.23
+14215.0,236.917,3532.8,50.41,27.23
+14220.0,237.000,3532.1,50.42,27.22
+14225.0,237.083,3533.9,50.40,27.23
+14230.0,237.167,3537.5,50.38,27.22
+14235.0,237.250,3536.4,50.38,27.22
+14240.0,237.333,3538.6,50.37,27.22
+14245.0,237.417,3541.8,50.34,27.22
+14250.0,237.500,3541.8,50.34,27.23
+14255.0,237.583,3542.9,50.34,27.22
+14260.0,237.667,3538.6,50.37,27.24
+14265.0,237.750,3537.8,50.37,27.24
+14270.0,237.833,3535.0,50.40,27.23
+14275.0,237.917,3535.7,50.39,27.23
+14280.0,238.000,3533.2,50.41,27.24
+14285.0,238.083,3534.6,50.40,27.24
+14290.0,238.167,3533.2,50.41,27.24
+14295.0,238.250,3534.3,50.40,27.23
+14300.0,238.333,3536.8,50.38,27.23
+14305.0,238.417,3535.7,50.39,27.25
+14310.0,238.500,3536.4,50.38,27.24
+14315.0,238.583,3537.1,50.38,27.22
+14320.0,238.667,3538.6,50.37,27.23
+14325.0,238.750,3537.5,50.38,27.24
+14330.0,238.833,3537.1,50.38,27.24
+14335.0,238.917,3536.0,50.39,27.24
+14340.0,239.000,3537.8,50.37,27.23
+14345.0,239.083,3540.0,50.36,27.23
+14350.0,239.167,3540.0,50.36,27.24
+14355.0,239.250,3538.9,50.37,27.24
+14360.0,239.333,3541.1,50.35,27.24
+14365.0,239.417,3538.9,50.37,27.24
+14370.0,239.500,3541.1,50.35,27.24
+14375.0,239.583,3540.7,50.35,27.24
+14380.0,239.667,3536.8,50.38,27.23
+14385.0,239.750,3541.8,50.34,27.23
+14390.0,239.833,3540.3,50.36,27.23
+14395.0,239.917,3541.8,50.34,27.24
+14400.0,240.000,3541.4,50.35,27.23
+# FIN: Tiempo maximo de 4 horas alcanzado.

@@ -199,7 +199,7 @@ def procesar_experimento(ruta_csv, idx):
     Devuelve: (fila de resultados para la tabla, datos para la comparativa).
     """
     nombre = os.path.splitext(os.path.basename(ruta_csv))[0]
-    carpeta = os.path.join(carpeta_salida, f"Exp_{idx}_{nombre}")
+    carpeta = os.path.join(carpeta_salida, f"Exp{idx}_{nombre}")
     os.makedirs(carpeta, exist_ok=True)
 
     # Datos y condiciones iniciales
